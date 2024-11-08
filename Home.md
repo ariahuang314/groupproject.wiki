@@ -1,4 +1,4 @@
-# Hello，ESG!
+# ESGJOY!
 
 The project focuses on automating ESG report processing, extracting structured data, and conducting scoring.
 
