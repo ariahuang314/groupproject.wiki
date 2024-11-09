@@ -19,7 +19,9 @@ We mainly base our scoring steps on the following three points:
 
 **Table 2: ESG Ratings Key Issue hierarchy**
 
-<img width="422" alt="ESG Ratings Key Issue hierarchy" src="https://github.com/user-attachments/assets/29793bf1-c2e2-4b0d-9d4b-0ac5023dbbe8">
+<div align="center">
+  <img width="422" alt="ESG Ratings Key Issue hierarchy" src="https://github.com/user-attachments/assets/29793bf1-c2e2-4b0d-9d4b-0ac5023dbbe8">
+</div>
 
  - **5.3.2 Rating & scores**: Further break down each dimension into sub-metrics, e.g.:
    - **5.3.2.1 Overall Company ESG Rating**: The top-level assessment is the overall Company ESG Rating, based on a global seven-band scale ranging from AAA (the highest ESG Rating) to CCC (the lowest ESG Rating). This rating system, referencing MSCI’s standards, is not absolute but is intended to be interpreted relative to performance within the healthcare industry. The purpose of this rating is to interpret the company’s ESG performance in comparison with industry peers.
