@@ -10,7 +10,9 @@ We mainly base our scoring steps on the following three points:
 
 **Table 1: Hierarchy of ESG Scores**
 
-![Hierarchy of ESG Scores](https://github.com/user-attachments/assets/d430d13e-f97e-4dfd-b11f-7e2c6f6aa29b)
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/d430d13e-f97e-4dfd-b11f-7e2c6f6aa29b" alt="Hierarchy of ESG Scores">
+</div>
 
 # 5.3 Scoring Dimensions
  - **5.3.1 Indicator Framework**: We refer to the SGX ESG indicator framework and incorporate the unique characteristics of the MSCI healthcare industry, ultimately identifying 18 key issues and 39 indicators, resulting in the following hierarchical structure:
