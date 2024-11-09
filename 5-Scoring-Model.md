@@ -20,7 +20,7 @@ We mainly base our scoring steps on the following three points:
 
 
 <div align="center">
-  <img width="422" alt="ESG Ratings Key Issue hierarchy" src="https://github.com/user-attachments/assets/29793bf1-c2e2-4b0d-9d4b-0ac5023dbbe8">
+  <img width="500" alt="ESG Ratings Key Issue hierarchy" src="https://github.com/user-attachments/assets/29793bf1-c2e2-4b0d-9d4b-0ac5023dbbe8">
 </div>
 <div align="center">
   Table 2: ESG Ratings Key Issue hierarchy
@@ -40,7 +40,7 @@ We mainly base our scoring steps on the following three points:
    - **5.3.2.3 Key Metrics scores**: The ESG scoring framework assigns scores based on three main indicator types: Disclosure, Rating, and Special Indicators. Each company receives a score on selected key indicators, with values ranging from 0 to 100. The specific scoring criteria are provided in the table below. 
 
 <div align="center">
-<img width="422" alt="Metrics scoring criteria" src="https://github.com/user-attachments/assets/6c9e063c-3839-4f6a-96d5-51850d6b0086">
+<img width="500" alt="Metrics scoring criteria" src="https://github.com/user-attachments/assets/6c9e063c-3839-4f6a-96d5-51850d6b0086">
 </div>
 <div align="center">
   Table 4: Metrics scoring criteria
@@ -55,7 +55,7 @@ We mainly base our scoring steps on the following three points:
    - **Calculation of Weights**: We collected 83 ESG reports from publicly listed companies across various sub-sectors within Singapore’s healthcare industry. By calculating the frequency of topic mentions, we established weights for each metric.
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/2edb22da-70e7-4cbf-8892-b82e0640f169" alt="Frequency Distribution" width="600">
+<img src="https://github.com/user-attachments/assets/2edb22da-70e7-4cbf-8892-b82e0640f169" alt="Frequency Distribution" width="750">
 </div>
 <div align="center">
 Table 5: Distribution of ESG reports in the healthcare industry
