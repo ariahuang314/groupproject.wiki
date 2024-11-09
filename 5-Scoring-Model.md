@@ -55,10 +55,10 @@ We mainly base our scoring steps on the following three points:
    - **Calculation of Weights**: We collected 83 ESG reports from publicly listed companies across various sub-sectors within Singapore’s healthcare industry. By calculating the frequency of topic mentions, we established weights for each metric.
 
 <div align="center">
-  ![Frequency Distribution](https://github.com/user-attachments/assets/2edb22da-70e7-4cbf-8892-b82e0640f169)
+<img src="https://github.com/user-attachments/assets/2edb22da-70e7-4cbf-8892-b82e0640f169" alt="Frequency Distribution" width="500">
 </div>
 <div align="center">
-**Table 5: Distribution of ESG reports in the healthcare industry**
+Table 5: Distribution of ESG reports in the healthcare industry
 </div>
 
 # 5.4 Scoring Output
