@@ -8,7 +8,7 @@ We mainly base our scoring steps on the following three points:
  - **Weighted total score**: The score for each indicator is weighted according to its importance in the overall ESG performance, resulting in a company's weighted total score.
  - **ESG letter rating**: The company's final ESG performance is converted into a letter rating, ranging from the highest AAA to the lowest CCC. This rating is determined through a predefined score-to-letter rating matrix.
 
-**Table 1**: Hierarchy of ESG Scores
+**Table 1: Hierarchy of ESG Scores**
 
 ![Hierarchy of ESG Scores](https://github.com/user-attachments/assets/d430d13e-f97e-4dfd-b11f-7e2c6f6aa29b)
 
@@ -17,6 +17,10 @@ We mainly base our scoring steps on the following three points:
 
  - **5.3.2 Rating & scores**: Further break down each dimension into sub-metrics, e.g.:
    - **5.3.2.1 Overall Company ESG Rating**: The top-level assessment is the overall Company ESG Rating, based on a global seven-band scale ranging from AAA (the highest ESG Rating) to CCC (the lowest ESG Rating). This rating system, referencing MSCI’s standards, is not absolute but is intended to be interpreted relative to performance within the healthcare industry. The purpose of this rating is to interpret the company’s ESG performance in comparison with industry peers.
+
+**Table 2: The final Industry-Adjusted Company Score mapped to a letter rating**
+
+<img width="864" alt="The final Industry-Adjusted Company Score mapped to a letter rating" src="https://github.com/user-attachments/assets/233c3897-cc28-4da4-9322-e59385d3def6">
 
    - **5.3.2.2 Overall Company ESG Scoring**: The overall ESG score of a company is calculated as a weighted average of scores across key ESG issues. Each critical issue is assigned a specific weight based on its importance, and the final score reflects the aggregated performance across all weighted indicators.
    - **5.3.2.3 Key Metrics scores**: The ESG scoring framework assigns scores based on three main indicator types: Disclosure, Rating, and Special Indicators. Each company receives a score on selected key indicators, with values ranging from 0 to 100. The specific scoring criteria are provided in the table below. 
