@@ -152,56 +152,38 @@ The project focuses on automating ESG report processing, extracting structured d
      - **Data Security Measures**: Outline data security measures such as encryption and access control to prevent data breaches during processing.
 
 ## 5. Scoring Model
-   - **5.1 Model Overview**
-     - **Model Objective**: Briefly explain the model's design goal, such as measuring a company’s environmental, social, and governance (ESG) performance.
-     - **Model Type**: Describe the type of scoring model, such as rule-based, machine learning, deep learning, or a combination.
+   - **5.1 Model Description**
+     - **Model Objectives**: To assess and quantify a company's performance in terms of environmental, social responsibility, and governance (ESG) factors. These scores assist investors, companies, and stakeholders in understanding a company’s sustainability and social responsibility risks. This, in turn, supports sustainable business practices, helping governments, businesses, and investors identify and manage non-financial risks, thereby promoting sustainable development.
+     - **Model Type**: A rule-based scoring model is used: specific scoring rules, weights, and thresholds are set to extract structured data and convert it into a composite score and rating to evaluate the ESG performance of a particular company.
 
-   - **5.2 Scoring Dimensions**
-     - **Dimension Breakdown**: List the dimensions included in the scoring, such as Environment (E), Social (S), and Governance (G).
-     - **Sub-metrics**: Further break down each dimension into sub-metrics, e.g.:
-       - **Environment**: Carbon emissions, energy use, waste management, water conservation.
-       - **Social**: Employee diversity, community relations, employee welfare, health and safety.
-       - **Governance**: Board structure, shareholder rights, corporate transparency.
-     - **Weighting for Each Dimension**: Describe the weight assigned to each dimension or sub-metric in the total score and the method for determining weights.
-
-   - **5.3 Scoring Methodology**
+- **5.2 Scoring Methodology**
      - **Rule-based Scoring**: If using a rule-based scoring model, list how rules are created. For example, set score ranges for an environmental metric and categorize scores as "low," "medium," or "high."
      - **Machine Learning Model**: If using machine learning, detail the reason for model selection (e.g., regression, classification, decision tree, random forest, neural networks).
      - **Hybrid Scoring Model**: If combining rule-based and machine learning models, explain how each part collaborates. For instance, the rule model may filter data, and the machine learning model handles final scoring.
 
-   - **5.4 Model Training and Data**
-     - **Training Dataset**: List data sources and datasets used for model training, ensuring they cover diverse company types and scoring scenarios.
-     - **Data Preparation**: Briefly describe how training data is processed, including feature selection, missing value handling, and data standardization.
-     - **Dataset Split**: Explain the dataset split (e.g., 80:10:10 for training, validation, and test sets) to ensure model accuracy.
-     - **Data Labels**: Describe how labels are defined and sourced if the model requires supervised learning.
+   - **5.3 Scoring Dimensions**
+     - **5.3.1 Indicator Framework**: List the dimensions included in the scoring, such as Environment (E), Social (S), and Governance (G).
+     - **5.3.2 Rating & scores**: Further break down each dimension into sub-metrics, e.g.:
+       - **Environment**: Carbon emissions, energy use, waste management, water conservation.
+       - **Social**: Employee diversity, community relations, employee welfare, health and safety.
+       - **Governance**: Board structure, shareholder rights, corporate transparency.
+     - **5.3.3 Weighting for Each Dimension**: 
+       - **What Topics Are Important?**: Due to the nature of their primary business, the ESG focus varies across industries. For instance, in the financial industry, governance-related topics (such as corporate governance, transparency, and compliance) are more frequently emphasized. In the consumer goods industry, topics related to supply chain management and social responsibility appear more often. In the healthcare industry, topics such as medical waste management and social welfare are more prevalent. Therefore, we aim to reflect the importance of these topics in the scoring by assigning appropriate weights.
+       - **Method for Creating the Dictionary**: 
+         1) Collect a set of documents related to specific topics and use natural language processing techniques to extract the most representative terms from the text.
+         2) Review industry reports, research papers, and ESG reports that cover specific topics, and extract frequently occurring keywords.
+         3) Use synonym and thesaurus tools to expand the range of keywords and capture more content related to the topics.
+       - **Calculation of Weights**: We collected 83 ESG reports from publicly listed companies across various sub-sectors within Singapore’s healthcare industry. By calculating the frequency of topic mentions, we established weights for each metric.
+（picture）
 
-   - **5.5 Model Algorithm and Workflow**
-     - **Algorithm Workflow**: Briefly describe the core algorithm workflow, e.g., data input, feature extraction, and score calculation.
-     - **Weight Allocation**: If scoring involves weight allocation, list the weight distribution of each metric and the method of calculation.
-     - **Calculation Process**: List steps in the scoring model calculation to understand how scores are generated. For instance, explain if the ESG score is a weighted average of each dimension.
+   - **5.4 Scoring Output**
+     - **Data Output Format**: The output should be in CSV format, importable into database systems to facilitate batch data processing and ensure seamless integration of the scoring model with other systems.
 
-   - **5.6 Model Evaluation and Validation**
-     - **Evaluation Metrics**: List metrics used to evaluate model effectiveness, such as accuracy, mean squared error (MSE), AUC.
-     - **Cross-validation**: Describe the cross-validation or other validation strategies applied to the model.
-     - **Model Interpretability**: Describe how to ensure model interpretability (e.g., using SHAP values, LIME) to help users understand the basis of scores.
-     - **Model Limitations**: State any model limitations, such as reliance on specific data sources or lack of real-time updates.
+   - **5.5 Visualization of Scoring Results**
+     - TBC
 
-   - **5.7 Visualization of Scoring Results**
-     - **Visualization Types**: List the types of visualizations used for scoring results, such as charts, radar charts, bar graphs, to help users interpret results.
-     - **Dimension Display**: Describe how scores for different dimensions are presented visually, with an explanation of how graphs illustrate company ESG performance.
-
-   - **5.8 Scoring Output**
-     - **Output Format**: Describe the output format for scores (e.g., JSON, CSV) to enable integration with other systems.
-     - **Scoring Levels**: Specify score categories, e.g., A, B, C, or range categories such as high, medium, low to help users interpret results.
-     - **Detailed Explanation**: Provide explanations for scores to help users understand the meaning behind each score.
-
-   - **5.9 Model Improvement and Optimization**
-     - **Optimization Plan**: Describe planned model optimizations, such as adding new metrics, adjusting weights, or switching algorithms.
-     - **Feedback and Adjustment**: Explain how user feedback will drive continuous model adjustments, such as parameter tuning or incorporating new data sources.
-
-   - **5.10 Fairness and Compliance**
-     - **Fairness**: Describe how the model ensures fairness and avoids biases towards certain types of companies or industries.
-     - **Compliance**: Explain how the scoring model adheres to industry or regional ESG scoring standards to ensure regulatory compliance.
+   - **5.6 Model Improvement and Optimization**
+     - The advantages of a rule-based scoring model lie in its transparency, simplicity, and ease of interpretation, allowing users to clearly understand the basis and process of scoring. However, this model has limitations due to the subjectivity of its rules and limited adaptability to complex situations. For example, simple threshold settings may overlook dynamic factors and differences across industries. Therefore, the rules need to be regularly updated to ensure the model's accuracy and relevance.
 
 ## 6. Frontend Design
    - **6.1 User Interface Overview**: Describe the overall design philosophy, including main layout and design principles.
