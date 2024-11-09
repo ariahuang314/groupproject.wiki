@@ -8,28 +8,14 @@
  - **Weighted total score**: The score for each indicator is weighted according to its importance in the overall ESG performance, resulting in a company's weighted total score.
  - **ESG letter rating**: The company's final ESG performance is converted into a letter rating, ranging from the highest AAA to the lowest CCC. This rating is determined through a predefined score-to-letter rating matrix.
 <center>**Table 1: Hierarchy of ESG Scores**</center>
+![Hierarchy of ESG Scores](https://github.com/user-attachments/assets/d430d13e-f97e-4dfd-b11f-7e2c6f6aa29b)
 
 # 5.3 Scoring Dimensions
  - **5.3.1 Indicator Framework**: We refer to the SGX ESG indicator framework and incorporate the unique characteristics of the MSCI healthcare industry, ultimately identifying 18 key issues and 39 indicators, resulting in the following hierarchical structure:
 
  - **5.3.2 Rating & scores**: Further break down each dimension into sub-metrics, e.g.:
    - **5.3.2.1 Overall Company ESG Rating**: The top-level assessment is the overall Company ESG Rating, based on a global seven-band scale ranging from AAA (the highest ESG Rating) to CCC (the lowest ESG Rating). This rating system, referencing MSCI’s standards, is not absolute but is intended to be interpreted relative to performance within the healthcare industry. The purpose of this rating is to interpret the company’s ESG performance in comparison with industry peers.
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-a9af3f25-7fff-7531-474e-5568c25dd429"><div dir="ltr" style="margin-left:0pt;" align="left">
-Letter Rating | Leader/Laggard | Final Industry-Adjusted Company Score
--- | -- | --
-AAA | Leader | 85.72 - 100.0
-AA | Leader | 71.44 - 85.71
-A | Average | 57.15 - 71.43
-BBB | Average | 42.87 - 57.14
-BB | Average | 28.68 - 42.86
-B | Laggard | 14.30 - 28.67
-CCC | Laggard | 0.0 - 14.29
 
-</div></b><!--EndFragment-->
-</body>
-</html>
    - **5.3.2.2 Overall Company ESG Scoring**: The overall ESG score of a company is calculated as a weighted average of scores across key ESG issues. Each critical issue is assigned a specific weight based on its importance, and the final score reflects the aggregated performance across all weighted indicators.
    - **5.3.2.3 Key Metrics scores**: The ESG scoring framework assigns scores based on three main indicator types: Disclosure, Rating, and Special Indicators. Each company receives a score on selected key indicators, with values ranging from 0 to 100. The specific scoring criteria are provided in the table below. 
  - **5.3.3 Weighting for Each Dimension**: 
