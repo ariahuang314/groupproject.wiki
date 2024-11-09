@@ -9,10 +9,10 @@ We mainly base our scoring steps on the following three points:
  - **ESG letter rating**: The company's final ESG performance is converted into a letter rating, ranging from the highest AAA to the lowest CCC. This rating is determined through a predefined score-to-letter rating matrix.
 
 <div align="center"> 
-  <img src="https://github.com/user-attachments/assets/d430d13e-f97e-4dfd-b11f-7e2c6f6aa29b" alt="Hierarchy of ESG Scores" width="300">
+  <img src="https://github.com/user-attachments/assets/d430d13e-f97e-4dfd-b11f-7e2c6f6aa29b" alt="Hierarchy of ESG Scores" width="400">
 </div>
 <div align="center">
-  **Table 1: Hierarchy of ESG Scores**
+  Table 1: Hierarchy of ESG Scores
 </div>
 
 # 5.3 Scoring Dimensions
@@ -23,17 +23,17 @@ We mainly base our scoring steps on the following three points:
   <img width="422" alt="ESG Ratings Key Issue hierarchy" src="https://github.com/user-attachments/assets/29793bf1-c2e2-4b0d-9d4b-0ac5023dbbe8">
 </div>
 <div align="center">
-  **Table 2: ESG Ratings Key Issue hierarchy**
+  Table 2: ESG Ratings Key Issue hierarchy
 </div>
 
  - **5.3.2 Rating & scores**: Further break down each dimension into sub-metrics, e.g.:
    - **5.3.2.1 Overall Company ESG Rating**: The top-level assessment is the overall Company ESG Rating, based on a global seven-band scale ranging from AAA (the highest ESG Rating) to CCC (the lowest ESG Rating). This rating system, referencing MSCI’s standards, is not absolute but is intended to be interpreted relative to performance within the healthcare industry. The purpose of this rating is to interpret the company’s ESG performance in comparison with industry peers.
 
 <div align="center">
-  <img width="864" alt="The final Industry-Adjusted Company Score mapped to a letter rating" src="https://github.com/user-attachments/assets/233c3897-cc28-4da4-9322-e59385d3def6">
+  <img width="700" alt="The final Industry-Adjusted Company Score mapped to a letter rating" src="https://github.com/user-attachments/assets/233c3897-cc28-4da4-9322-e59385d3def6">
 </div>
 <div align="center">
-  **Table 3: The final Industry-Adjusted Company Score mapped to a letter rating**
+  Table 3: The final Industry-Adjusted Company Score mapped to a letter rating
 </div>
 
    - **5.3.2.2 Overall Company ESG Scoring**: The overall ESG score of a company is calculated as a weighted average of scores across key ESG issues. Each critical issue is assigned a specific weight based on its importance, and the final score reflects the aggregated performance across all weighted indicators.
@@ -43,7 +43,7 @@ We mainly base our scoring steps on the following three points:
 <img width="422" alt="Metrics scoring criteria" src="https://github.com/user-attachments/assets/6c9e063c-3839-4f6a-96d5-51850d6b0086">
 </div>
 <div align="center">
-  **Table 4: Metrics scoring criteria**
+  Table 4: Metrics scoring criteria
 </div>
 
  - **5.3.3 Weighting for Each Dimension**: 
