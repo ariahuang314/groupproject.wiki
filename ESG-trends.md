@@ -6,6 +6,7 @@ This report provides a comprehensive analysis of Environmental, Social, and Gove
 
 
 Methodology
+
 1.	Data Collection
 ESG Reports: Collected URLs for ESG reports from 2020 to 2022 for the healthcare sector from [ResponsibilityReports](https://www.responsibilityreports.com/).
 Financial Data: Financial data for Johnson & Johnson, Boston Scientific Corporation, and UnitedHealth Group Inc. was sourced from [Companies Market Cap](https://companiesmarketcap.com/), focusing on key financial indicators relevant to our analysis.
