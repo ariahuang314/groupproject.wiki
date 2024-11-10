@@ -56,32 +56,43 @@ b.	ESG Score Comparison (Sector VS Industry)
  
 
 ●	Environmental Score (E) Comparison: The healthcare sector average environmental score is relatively high, with Drug Manufacturers scoring the highest (5.66) and Health Care Plans scoring the lowest (5.09). This indicates that while environmental practices are strong across the sector, there is room for improvement, especially in Health Care Plans.
+
 ●	Social Score (S) Comparison: Social scores are generally low across all healthcare sub-sectors, with Health Care Plans scoring the highest (3.96) but still below the sector average. This suggests that social responsibility is a consistent challenge within the sector, highlighting the need for enhanced efforts in areas like customer welfare and community engagement.
+
 ●	Governance Score (G) Comparison: Governance scores are stable and strong across all industries, with Medical Appliances & Equipment scoring the highest (5.89), reflecting a well-established commitment to governance practices within the healthcare sector. This stability in governance practices is a strength that contributes positively to the sector's overall ESG profile.
 
 c.	ESG Labels’ Score Comparison (Sector VS Industry) 
  
 
 ●	Strengths in Drug Manufacturers: Drug Manufacturers exceed the healthcare sector average in categories like Water and Wastewater Management, Employee Health and Safety, and Waste and Hazardous Materials Management, showing a strong focus on environmental sustainability and employee safety within this sub-sector.
+
 ●	Areas for Improvement: Drug Manufacturers score below the sector average in Customer Privacy, Competitive Behavior, and Systemic Risk Management, indicating potential weaknesses in data protection, ethical competition, and long-term risk preparedness compared to the broader healthcare sector.
 
  
 
 ●	Strengths in Medical Appliances & Equipment: This sub-sector surpasses the healthcare sector average in Waste and Hazardous Materials Management, Water and Wastewater Management, and Employee Health and Safety, indicating a strong commitment to environmental stewardship and worker protection.
+
 ●	Areas for Improvement: Medical Appliances & Equipment falls below the sector average in Air Quality, Customer Privacy, and Competitive Behavior, suggesting areas where the sub-sector could enhance performance in environmental impact, data protection, and ethical competitive practices.
 
  
 
 ●	Strengths in Health Care Plans: Health Care Plans exceed the sector average in Waste and Hazardous Materials Management, Employee Health and Safety, and Water and Wastewater Management, indicating strong environmental practices and a focus on employee safety.
+
 ●	Areas for Improvement: Health Care Plans fall below the sector average in Customer Privacy, Competitive Behavior, and Systemic Risk Management, suggesting the need for improvement in data protection, ethical competition, and long-term risk mitigation strategies.
 
 Strengths:
+
 ●	The healthcare sector excels in environmental management across all sub-sectors, with high scores in Waste and Hazardous Materials Management and Water and Wastewater Management, reflecting a strong commitment to sustainability.
+
 ●	Employee Health and Safety is a consistent strength, indicating a focus on providing safe working conditions and promoting workforce well-being.
+
 ●	Governance practices are robust, with high scores across the board, showcasing strong adherence to ethical standards and regulatory compliance.
 Weaknesses:
+
 ●	Social Responsibility is an area for improvement, especially in Customer Privacy and Customer Welfare, where lower scores suggest that patient data protection and well-being are not fully optimized.
+
 ●	Competitive Behavior scores indicate a need for enhanced ethical practices in competition, which is below the sector average in multiple sub-sectors.
+
 ●	Systemic Risk Management scores are lower, implying that healthcare companies may need to strengthen their strategies to address long-term and industry-wide risks more effectively.
 
 
@@ -129,13 +140,19 @@ UnitedHealth Group Inc.: There is a moderate positive correlation (0.57) between
 
 d.	Summary
 This part of analysis reveals varying degrees of correlation between ESG scores and financial performance across Johnson & Johnson, Boston Scientific Corporation, and UnitedHealth Group Inc.:
+
 ●	Johnson & Johnson demonstrates a strong positive correlation between ESG scores and both market cap and annual earnings, while also showing alignment with lower expenses as ESG scores decrease. This suggests that robust ESG practices may support financial stability and investor confidence. The alignment between ESG scores and reduced expenses could indicate that cost-saving measures are part of Johnson & Johnson’s ESG strategy, potentially through sustainable operations or efficiency improvements.
+
 ●	Boston Scientific Corporation shows a negative correlation between ESG scores and both market cap and annual expenses. As ESG scores improve, market cap initially lags but then increases, suggesting that the impact of ESG on valuation may be delayed or secondary to other financial factors. The steady rise in expenses despite fluctuating ESG scores may indicate that ESG initiatives in this company involve upfront investments or are less directly linked to cost reductions.
+
 ●	UnitedHealth Group Inc. has a moderate positive correlation between ESG scores and both market cap and earnings, along with rising expenses. This indicates that while strong ESG performance supports market valuation and revenue growth, other factors—such as expanding operations and higher operational costs—may also drive expenses independently of ESG initiatives.
 
 Potential Reasons for These Results
+
 ●	Sector-Specific Factors: The healthcare industry’s reliance on research, development, and regulatory compliance may impact the direct correlation between ESG scores and financial metrics. For example, ESG-related expenses could reflect investments in compliance, safety, or patient care rather than immediate cost savings.
+
 ●	Delayed Financial Impact: ESG initiatives often require long-term investment, and their financial benefits may take time to manifest. This is evident in Boston Scientific’s case, where expenses rise with ESG improvements, likely due to upfront costs.
+
 ●	Investor Sentiment and Market Perception: High ESG scores can enhance investor confidence, as seen with Johnson & Johnson, where strong governance and sustainability practices positively influence market cap and earnings. However, for companies like Boston Scientific, market cap increases may lag ESG improvements, possibly due to investors waiting to see sustained ESG performance.
 
 e.	Company ESG Analysis(Amgen Inc.)
@@ -143,22 +160,33 @@ e.	Company ESG Analysis(Amgen Inc.)
 
 
 Reason for increasing GHG_Emissions Score
+
 ●	Carbon Neutrality and Scope 1 & 2 Emissions: Amgen invested in energy efficiency projects and low-carbon technologies, such as replacing large boilers with smaller, more energy-efficient ones at its Thousand Oaks facility, which reduced annual carbon emissions by approximately 465 metric tons. They expanded their electric vehicle fleet with a target of 1,800 EVs by 2027 and aimed for all Amgen facilities to achieve 100% renewable electricity by 2027.
+
 ●	Supplier Engagement and Scope 3 Emissions: To address Scope 3 emissions, Amgen joined the Science Based Targets initiative (SBTi) and engaged suppliers in carbon reduction initiatives. They established a target to engage 73% of suppliers by spending in supporting science-based targets by 2027. This collaborative effort included training and resources to encourage emissions reductions across Amgen's supply chain, contributing to a comprehensive approach to emissions reduction.
 
  
 Reason for increasing Product_Quality_And_Safety Score
+
 ●	Enhanced Quality Management System (QMS): Amgen implemented a robust QMS that aligns with international standards (e.g., cGMP, ISO 13485, ICH), ensuring high product quality through extensive checks and regulatory compliance.
+
 ●	Digital Strategy and Innovation: A new Digital Strategy and Innovation function within the Global Quality organization leverages data science and predictive analytics to proactively identify risks and prevent product defects.
+
 ●	Integrated Product Surveillance (IPS) Program: The IPS program, launched in 2022, improved patient safety by enhancing process automation, record accuracy, and cross-functional oversight, enabling faster and more efficient issue resolution.
+
 ●	Supplier Oversight and Training: Amgen introduced a global vendor training portal in 2022 and updated oversight processes to ensure supplier compliance with quality standards.
+
 ●	Commitment to Continuous Improvement: Regular audits, corrective actions, and employee training on quality standards have further strengthened Amgen's focus on maintaining high levels of compliance and product safety.
 
  
 Reason for decreasing Systemic_Risk_Management Score:
+
 ●	Limited Updates in Governance Practices: While the board structure and principles emphasize strong corporate governance, there may have been limited visible advancements or updates in the risk management framework over recent years, potentially impacting perception or scoring.
+
 ●	Focus on Diversity over Risk Management: The governance narrative heavily focuses on board diversity and composition, with less emphasis on proactive, evolving risk management strategies. While diversity is essential, it may have diverted attention from continuous improvement in risk oversight.
+
 ●	Lack of New Risk Mitigation Strategies: The materials highlight existing risk management practices but may lack new or enhanced strategies addressing emerging risks, such as cybersecurity or environmental risks. In the current dynamic risk landscape, stakeholders often expect frequent updates and proactive approaches to risk management.
+
 ●	Perceived Gaps in Enterprise-Wide Risk Coverage: Although Amgen mentions an enterprise-wide approach to risk management, there might be perceived gaps in how comprehensively risks are addressed or communicated to stakeholders, leading to a lower score if these practices do not meet rising industry standards.
 
 
