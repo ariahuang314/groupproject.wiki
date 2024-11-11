@@ -51,7 +51,7 @@ The result of this step is a structured list of ESG metrics, with each entry con
 
 To ensure consistency between extracted ESG metrics and predefined standardized ESG metrics, similarity calculation methods are used to compare the extracted metrics with a list of standardized metrics. Each extracted metric is matched to the closest standardized metric based on similarity scores for uniform analysis and reporting.
 
-• ### Steps
+### Steps
 1. **Load Predefined Standard Metrics**: Load a dictionary of standardized ESG metrics, ensuring these metrics are recognized standards within the organization or industry.
 2. **Vector Representation**:
    - Use TF-IDF vectorization to convert each extracted and standard metric into vectors, allowing for similarity computation.
