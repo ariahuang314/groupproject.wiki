@@ -1,18 +1,18 @@
-ESG Analysis Report for the Healthcare Sector (2020-2022)
+# ESG Analysis Report for the Healthcare Sector (2020-2022)
 
 
-Introduction
+## Introduction
 
 This report provides a comprehensive analysis of Environmental, Social, and Governance (ESG) performance in the healthcare sector from 2020 to 2022. Using the ESG-Bert model, the report examined sector-wide ESG scores and identified key trends and patterns in specific ESG dimensions. Additionally, the report analyzed the financial data of Johnson & Johnson, Boston Scientific Corporation, and UnitedHealth Group Inc. to explore the correlation between ESG scores and financial performance.
 
 
-Methodology
+## Methodology
 
-1.	Data Collection
+### 1.	Data Collection
 ESG Reports: Collected URLs for ESG reports from 2020 to 2022 for the healthcare sector from [ResponsibilityReports](https://www.responsibilityreports.com/).
 Financial Data: Financial data for Johnson & Johnson, Boston Scientific Corporation, and UnitedHealth Group Inc. was sourced from [Companies Market Cap](https://companiesmarketcap.com/), focusing on key financial indicators relevant to our analysis.
 
-2.	ESG Analysis Using ESG-Bert
+### 2.	ESG Analysis Using ESG-Bert
 The ESG-Bert model (https://github.com/quantmuse/esg-bert) was applied to each report, producing scores across multiple ESG dimensions, including waste management, greenhouse gas emissions, supply chain management, business ethics, systemic risk management, and data security.
 
 3.	Data Analysis
