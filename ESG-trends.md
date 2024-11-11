@@ -104,7 +104,6 @@ Weaknesses:
 a.	ESG VS Company Earning
  
 Johnson & Johnson:
-
 There is a strong positive correlation (0.97) between ESG scores and annual earnings. As the ESG score declines, annual earnings also decrease, indicating a close alignment between ESG performance and financial stability.
 
 Boston Scientific Corporation:
