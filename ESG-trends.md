@@ -15,29 +15,27 @@ Financial Data: Financial data for Johnson & Johnson, Boston Scientific Corporat
 ### 2.	ESG Analysis Using ESG-Bert
 The ESG-Bert model (https://github.com/quantmuse/esg-bert) was applied to each report, producing scores across multiple ESG dimensions, including waste management, greenhouse gas emissions, supply chain management, business ethics, systemic risk management, and data security.
 
-3.	Data Analysis
+### 3.	Data Analysis
 Leveraged Pandas, Statsmodels, Matplotlib, and NumPy to analyze data and derive meaningful insights.
 
 
-Analysis and Findings
+## Analysis and Findings
 
-1.	ESG Trends in the Healthcare Sector
+### 1.	ESG Trends in the Healthcare Sector
 
-a.	Sector ESG Score Analysis
+- **Sector ESG Score Analysis**
  
 
 The Environmental (E) and Governance (G) scores for the healthcare sector show a generally stable or upward trend from 2020 to 2022, indicating ongoing improvement in these areas. In contrast, the Social (S) score remains low and fluctuates slightly, suggesting ongoing challenges in social responsibility initiatives.
 
-b.	Labels Trends Analysis
+- **Labels Trends Analysis**
  
 
 From 2020 to 2022, the healthcare sector has shown improvements in Waste and GHG Emissions management and Supply Chain Management, indicating stronger environmental practices and supply chain efficiency. However, areas like Systemic Risk and Data Security have declined, highlighting potential weaknesses in managing risks and securing data effectively.
 
-c.	Sub-industry Trends Analysis
+- **Sub-industry Trends Analysis**
  
 Drug Manufacturers show improving environmental scores, steady governance, but face declining social scores, highlighting challenges in social responsibility.
-
- 
 
 Medical Appliances & Equipment maintain consistent governance, slight environmental improvement, and similar social score declines, pointing to sector-wide social responsibility issues.
  
@@ -45,26 +43,21 @@ Health Care Plans make notable environmental progress with slight social and gov
 
 The healthcare sector is making notable progress in environmental practices, with gradual improvements in waste management and emissions across sub-sectors. Governance practices remain strong, though there are slight signs of decline in some areas. However, social responsibility remains an area of concern, with declining scores indicating challenges in maintaining social standards. This summary highlights that while the sector is strengthening its environmental and governance practices, more consistent efforts are needed to improve social responsibility across healthcare sub-sectors.
 
-2.	Strengths and Weaknesses in ESG Practices
+### 2.	Strengths and Weaknesses in ESG Practices
 
-a.	Score Ranking
+- **Score Ranking**
  
 The healthcare sector excels in environmental management, including water and hazardous materials practices, and demonstrates a strong commitment to employee engagement and diversity. However, weaknesses in customer welfare, privacy, and business model resilience highlight areas where the sector could improve to enhance overall ESG performance.
 
-b.	ESG Score Comparison (Sector VS Industry)
+- **ESG Score Comparison (Sector VS Industry)**
  
-
- 
-
- 
-
 ●	Environmental Score (E) Comparison: The healthcare sector average environmental score is relatively high, with Drug Manufacturers scoring the highest (5.66) and Health Care Plans scoring the lowest (5.09). This indicates that while environmental practices are strong across the sector, there is room for improvement, especially in Health Care Plans.
 
 ●	Social Score (S) Comparison: Social scores are generally low across all healthcare sub-sectors, with Health Care Plans scoring the highest (3.96) but still below the sector average. This suggests that social responsibility is a consistent challenge within the sector, highlighting the need for enhanced efforts in areas like customer welfare and community engagement.
 
 ●	Governance Score (G) Comparison: Governance scores are stable and strong across all industries, with Medical Appliances & Equipment scoring the highest (5.89), reflecting a well-established commitment to governance practices within the healthcare sector. This stability in governance practices is a strength that contributes positively to the sector's overall ESG profile.
 
-c.	ESG Labels’ Score Comparison (Sector VS Industry) 
+- **ESG Labels’ Score Comparison (Sector VS Industry)** 
  
 
 ●	Strengths in Drug Manufacturers: Drug Manufacturers exceed the healthcare sector average in categories like Water and Wastewater Management, Employee Health and Safety, and Waste and Hazardous Materials Management, showing a strong focus on environmental sustainability and employee safety within this sub-sector.
@@ -191,7 +184,7 @@ Reason for decreasing Systemic_Risk_Management Score:
 
 
 
-Conclusion
+## Conclusion
 
 This project provided a comprehensive analysis of ESG trends, strengths, and weaknesses, and the relationship between ESG scores and financial performance within the healthcare sector, focusing on Johnson & Johnson, Boston Scientific Corporation, and UnitedHealth Group Inc. Using the ESG-Bert model to evaluate ESG scores across various dimensions alongside collected financial data, the study revealed how environmental, social, and governance practices are reflected in financial outcomes. While the healthcare sector demonstrated strengths in waste management and employee safety, challenges persisted in areas like customer privacy and competitive ethics. Each company's distinctive ESG approach also highlighted how diverse strategies can influence financial metrics, such as market cap, earnings, and expenses, in different ways.
 
