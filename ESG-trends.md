@@ -28,12 +28,12 @@ Leveraged Pandas, Statsmodels, Matplotlib, and NumPy to analyze data and derive 
 
 The Environmental (E) and Governance (G) scores for the healthcare sector show a generally stable or upward trend from 2020 to 2022, indicating ongoing improvement in these areas. In contrast, the Social (S) score remains low and fluctuates slightly, suggesting ongoing challenges in social responsibility initiatives.
 
-- **Labels Trends Analysis**
+#### Labels Trends Analysis
  
 
 From 2020 to 2022, the healthcare sector has shown improvements in Waste and GHG Emissions management and Supply Chain Management, indicating stronger environmental practices and supply chain efficiency. However, areas like Systemic Risk and Data Security have declined, highlighting potential weaknesses in managing risks and securing data effectively.
 
-- **Sub-industry Trends Analysis**
+#### Sub-industry Trends Analysis
  
 Drug Manufacturers show improving environmental scores, steady governance, but face declining social scores, highlighting challenges in social responsibility.
 
@@ -45,54 +45,54 @@ The healthcare sector is making notable progress in environmental practices, wit
 
 ### 2.	Strengths and Weaknesses in ESG Practices
 
-- **Score Ranking**
+#### Score Ranking
  
 The healthcare sector excels in environmental management, including water and hazardous materials practices, and demonstrates a strong commitment to employee engagement and diversity. However, weaknesses in customer welfare, privacy, and business model resilience highlight areas where the sector could improve to enhance overall ESG performance.
 
-- **ESG Score Comparison (Sector VS Industry)**
+#### ESG Score Comparison (Sector VS Industry)
  
-●	Environmental Score (E) Comparison: The healthcare sector average environmental score is relatively high, with Drug Manufacturers scoring the highest (5.66) and Health Care Plans scoring the lowest (5.09). This indicates that while environmental practices are strong across the sector, there is room for improvement, especially in Health Care Plans.
+- Environmental Score (E) Comparison: The healthcare sector average environmental score is relatively high, with Drug Manufacturers scoring the highest (5.66) and Health Care Plans scoring the lowest (5.09). This indicates that while environmental practices are strong across the sector, there is room for improvement, especially in Health Care Plans.
 
-●	Social Score (S) Comparison: Social scores are generally low across all healthcare sub-sectors, with Health Care Plans scoring the highest (3.96) but still below the sector average. This suggests that social responsibility is a consistent challenge within the sector, highlighting the need for enhanced efforts in areas like customer welfare and community engagement.
+- Social Score (S) Comparison: Social scores are generally low across all healthcare sub-sectors, with Health Care Plans scoring the highest (3.96) but still below the sector average. This suggests that social responsibility is a consistent challenge within the sector, highlighting the need for enhanced efforts in areas like customer welfare and community engagement.
 
-●	Governance Score (G) Comparison: Governance scores are stable and strong across all industries, with Medical Appliances & Equipment scoring the highest (5.89), reflecting a well-established commitment to governance practices within the healthcare sector. This stability in governance practices is a strength that contributes positively to the sector's overall ESG profile.
+- Governance Score (G) Comparison: Governance scores are stable and strong across all industries, with Medical Appliances & Equipment scoring the highest (5.89), reflecting a well-established commitment to governance practices within the healthcare sector. This stability in governance practices is a strength that contributes positively to the sector's overall ESG profile.
 
-- **ESG Labels’ Score Comparison (Sector VS Industry)** 
- 
-
-●	Strengths in Drug Manufacturers: Drug Manufacturers exceed the healthcare sector average in categories like Water and Wastewater Management, Employee Health and Safety, and Waste and Hazardous Materials Management, showing a strong focus on environmental sustainability and employee safety within this sub-sector.
-
-●	Areas for Improvement: Drug Manufacturers score below the sector average in Customer Privacy, Competitive Behavior, and Systemic Risk Management, indicating potential weaknesses in data protection, ethical competition, and long-term risk preparedness compared to the broader healthcare sector.
-
+#### ESG Labels’ Score Comparison (Sector VS Industry) 
  
 
-●	Strengths in Medical Appliances & Equipment: This sub-sector surpasses the healthcare sector average in Waste and Hazardous Materials Management, Water and Wastewater Management, and Employee Health and Safety, indicating a strong commitment to environmental stewardship and worker protection.
+- Strengths in Drug Manufacturers: Drug Manufacturers exceed the healthcare sector average in categories like Water and Wastewater Management, Employee Health and Safety, and Waste and Hazardous Materials Management, showing a strong focus on environmental sustainability and employee safety within this sub-sector.
 
-●	Areas for Improvement: Medical Appliances & Equipment falls below the sector average in Air Quality, Customer Privacy, and Competitive Behavior, suggesting areas where the sub-sector could enhance performance in environmental impact, data protection, and ethical competitive practices.
+- Areas for Improvement: Drug Manufacturers score below the sector average in Customer Privacy, Competitive Behavior, and Systemic Risk Management, indicating potential weaknesses in data protection, ethical competition, and long-term risk preparedness compared to the broader healthcare sector.
+
+
+- Strengths in Medical Appliances & Equipment: This sub-sector surpasses the healthcare sector average in Waste and Hazardous Materials Management, Water and Wastewater Management, and Employee Health and Safety, indicating a strong commitment to environmental stewardship and worker protection.
+
+- Areas for Improvement: Medical Appliances & Equipment falls below the sector average in Air Quality, Customer Privacy, and Competitive Behavior, suggesting areas where the sub-sector could enhance performance in environmental impact, data protection, and ethical competitive practices.
 
  
 
-●	Strengths in Health Care Plans: Health Care Plans exceed the sector average in Waste and Hazardous Materials Management, Employee Health and Safety, and Water and Wastewater Management, indicating strong environmental practices and a focus on employee safety.
+- Strengths in Health Care Plans: Health Care Plans exceed the sector average in Waste and Hazardous Materials Management, Employee Health and Safety, and Water and Wastewater Management, indicating strong environmental practices and a focus on employee safety.
 
-●	Areas for Improvement: Health Care Plans fall below the sector average in Customer Privacy, Competitive Behavior, and Systemic Risk Management, suggesting the need for improvement in data protection, ethical competition, and long-term risk mitigation strategies.
+- Areas for Improvement: Health Care Plans fall below the sector average in Customer Privacy, Competitive Behavior, and Systemic Risk Management, suggesting the need for improvement in data protection, ethical competition, and long-term risk mitigation strategies.
 
-Strengths:
+#### Strengths
 
-●	The healthcare sector excels in environmental management across all sub-sectors, with high scores in Waste and Hazardous Materials Management and Water and Wastewater Management, reflecting a strong commitment to sustainability.
+- The healthcare sector excels in environmental management across all sub-sectors, with high scores in Waste and Hazardous Materials Management and Water and Wastewater Management, reflecting a strong commitment to sustainability.
 
-●	Employee Health and Safety is a consistent strength, indicating a focus on providing safe working conditions and promoting workforce well-being.
+- Employee Health and Safety is a consistent strength, indicating a focus on providing safe working conditions and promoting workforce well-being.
 
-●	Governance practices are robust, with high scores across the board, showcasing strong adherence to ethical standards and regulatory compliance.
-Weaknesses:
+- Governance practices are robust, with high scores across the board, showcasing strong adherence to ethical standards and regulatory compliance.
 
-●	Social Responsibility is an area for improvement, especially in Customer Privacy and Customer Welfare, where lower scores suggest that patient data protection and well-being are not fully optimized.
+#### Weaknesses
 
-●	Competitive Behavior scores indicate a need for enhanced ethical practices in competition, which is below the sector average in multiple sub-sectors.
+- Social Responsibility is an area for improvement, especially in Customer Privacy and Customer Welfare, where lower scores suggest that patient data protection and well-being are not fully optimized.
 
-●	Systemic Risk Management scores are lower, implying that healthcare companies may need to strengthen their strategies to address long-term and industry-wide risks more effectively.
+- Competitive Behavior scores indicate a need for enhanced ethical practices in competition, which is below the sector average in multiple sub-sectors.
+
+- Systemic Risk Management scores are lower, implying that healthcare companies may need to strengthen their strategies to address long-term and industry-wide risks more effectively.
 
 
-3.	Correlation Between ESG Scores and Financial Performance
+## Correlation Between ESG Scores and Financial Performance
 
 a.	ESG VS Company Earning
  
