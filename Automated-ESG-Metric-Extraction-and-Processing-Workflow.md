@@ -1,4 +1,4 @@
-## Overview
+# Overview
 This workflow is designed to automatically extract Environmental, Social, and Governance (ESG) metrics from PDF reports, structure and clean the data, and perform similarity matching on the extracted metrics to standardize the data. The process includes the following steps:
 
 1. **PDF to Text**: Extract and clean text from PDF reports.
@@ -8,21 +8,19 @@ This workflow is designed to automatically extract Environmental, Social, and Go
 
 
 ***
-## 1. PDF to Text (`pdf_to_txt.ipynb`)
+# 1. PDF to Text (`pdf_to_txt.ipynb`)
 
 PDF files contain the complete content of ESG reports, but text extracted directly from PDFs often includes extraneous symbols, line breaks, and other irrelevant information, which makes it unsuitable for further natural language processing (NLP) tasks. Therefore, the first step is to read and clean the content of the PDF to obtain clear, well-separated text.
 
-### Steps
+## Steps
 1. **PDF Reading**: Use the `pdfplumber` library to read the content of each page in the PDF.
 2. **Text Cleaning**: Remove unnecessary whitespace, line breaks, page numbers, and retain only clean text data.
 3. **Sentence Splitting**: Use regular expressions to split the text into sentences, allowing the NLP model to process each section more accurately.
 
-### Output
+## Output
 The result is a clean, segmented text file with extraneous information removed. This text will be passed on to the next step to extract specific ESG metrics.
 
----
-
-## 2. JSON Transformation and Grouping (`transform_json.ipynb`)
+# 2. JSON Transformation and Grouping (`transform_json.ipynb`)
 
 The extracted text needs to be structured and grouped according to specific fields to create a structured entry for each ESG metric. Each entry includes the "metric" (indicator), "value," and "unit." Therefore, this step transforms text data into a JSON format that is more suitable for analysis.
 
