@@ -92,9 +92,9 @@ The healthcare sector excels in environmental management, including water and ha
 - Systemic Risk Management scores are lower, implying that healthcare companies may need to strengthen their strategies to address long-term and industry-wide risks more effectively.
 
 
-## Correlation Between ESG Scores and Financial Performance
+### Correlation Between ESG Scores and Financial Performance
 
-a.	ESG VS Company Earning
+#### ESG VS Company Earning
  
 Johnson & Johnson:
 There is a strong positive correlation (0.97) between ESG scores and annual earnings. As the ESG score declines, annual earnings also decrease, indicating a close alignment between ESG performance and financial stability.
@@ -106,9 +106,7 @@ UnitedHealth Group Inc.:
 A moderate positive correlation (0.71) exists between ESG scores and annual earnings. Although the ESG score peaks in 2021 and declines in 2022, earnings continue to rise steadily, suggesting that while ESG performance is beneficial, other factors may also drive financial growth.
 
 
-b.	ESG VS Company Market Cap
-
- 
+#### ESG VS Company Market Cap
 
 Johnson & Johnson: There is a strong positive correlation (0.96) between ESG scores and market cap. Despite declining ESG scores, the market cap has increased, suggesting that other financial or market factors may be driving its market value.
 
@@ -116,7 +114,7 @@ Boston Scientific Corporation: There is an inverse relationship, where a negativ
 
 UnitedHealth Group Inc.: The company shows a moderate positive correlation (0.57) between ESG scores and market cap. Market cap growth continues even as ESG scores fluctuate, implying that while ESG performance may support market value, it is likely not the primary driver.
 
-c.	ESG VS Company Expenses
+#### ESG VS Company Expenses
 
 Johnson & Johnson: There is a strong positive correlation (0.96) between ESG scores and annual expenses. As the ESG score declines, annual expenses also decrease, suggesting that reductions in ESG performance may coincide with cost-saving measures.
 
@@ -125,61 +123,55 @@ Boston Scientific Corporation: A negative correlation (-0.31) is observed betwee
 UnitedHealth Group Inc.: There is a moderate positive correlation (0.57) between ESG scores and annual expenses. While ESG scores fluctuate, expenses rise, implying that expenses may be increasing due to operational needs rather than directly reflecting ESG performance.
 
 
-d.	Summary
+#### Summary
 
 This part of analysis reveals varying degrees of correlation between ESG scores and financial performance across Johnson & Johnson, Boston Scientific Corporation, and UnitedHealth Group Inc.:
 
-●	Johnson & Johnson demonstrates a strong positive correlation between ESG scores and both market cap and annual earnings, while also showing alignment with lower expenses as ESG scores decrease. This suggests that robust ESG practices may support financial stability and investor confidence. The alignment between ESG scores and reduced expenses could indicate that cost-saving measures are part of Johnson & Johnson’s ESG strategy, potentially through sustainable operations or efficiency improvements.
+- Johnson & Johnson demonstrates a strong positive correlation between ESG scores and both market cap and annual earnings, while also showing alignment with lower expenses as ESG scores decrease. This suggests that robust ESG practices may support financial stability and investor confidence. The alignment between ESG scores and reduced expenses could indicate that cost-saving measures are part of Johnson & Johnson’s ESG strategy, potentially through sustainable operations or efficiency improvements.
 
-●	Boston Scientific Corporation shows a negative correlation between ESG scores and both market cap and annual expenses. As ESG scores improve, market cap initially lags but then increases, suggesting that the impact of ESG on valuation may be delayed or secondary to other financial factors. The steady rise in expenses despite fluctuating ESG scores may indicate that ESG initiatives in this company involve upfront investments or are less directly linked to cost reductions.
+- Boston Scientific Corporation shows a negative correlation between ESG scores and both market cap and annual expenses. As ESG scores improve, market cap initially lags but then increases, suggesting that the impact of ESG on valuation may be delayed or secondary to other financial factors. The steady rise in expenses despite fluctuating ESG scores may indicate that ESG initiatives in this company involve upfront investments or are less directly linked to cost reductions.
 
-●	UnitedHealth Group Inc. has a moderate positive correlation between ESG scores and both market cap and earnings, along with rising expenses. This indicates that while strong ESG performance supports market valuation and revenue growth, other factors—such as expanding operations and higher operational costs—may also drive expenses independently of ESG initiatives.
+- UnitedHealth Group Inc. has a moderate positive correlation between ESG scores and both market cap and earnings, along with rising expenses. This indicates that while strong ESG performance supports market valuation and revenue growth, other factors—such as expanding operations and higher operational costs—may also drive expenses independently of ESG initiatives.
 
 Potential Reasons for These Results
 
-●	Sector-Specific Factors: The healthcare industry’s reliance on research, development, and regulatory compliance may impact the direct correlation between ESG scores and financial metrics. For example, ESG-related expenses could reflect investments in compliance, safety, or patient care rather than immediate cost savings.
+- Sector-Specific Factors: The healthcare industry’s reliance on research, development, and regulatory compliance may impact the direct correlation between ESG scores and financial metrics. For example, ESG-related expenses could reflect investments in compliance, safety, or patient care rather than immediate cost savings.
 
-●	Delayed Financial Impact: ESG initiatives often require long-term investment, and their financial benefits may take time to manifest. This is evident in Boston Scientific’s case, where expenses rise with ESG improvements, likely due to upfront costs.
+- Delayed Financial Impact: ESG initiatives often require long-term investment, and their financial benefits may take time to manifest. This is evident in Boston Scientific’s case, where expenses rise with ESG improvements, likely due to upfront costs.
 
-●	Investor Sentiment and Market Perception: High ESG scores can enhance investor confidence, as seen with Johnson & Johnson, where strong governance and sustainability practices positively influence market cap and earnings. However, for companies like Boston Scientific, market cap increases may lag ESG improvements, possibly due to investors waiting to see sustained ESG performance.
+- Investor Sentiment and Market Perception: High ESG scores can enhance investor confidence, as seen with Johnson & Johnson, where strong governance and sustainability practices positively influence market cap and earnings. However, for companies like Boston Scientific, market cap increases may lag ESG improvements, possibly due to investors waiting to see sustained ESG performance.
 
-e.	Company ESG Analysis(Amgen Inc.)
+### Company ESG Analysis(Amgen Inc.)
  
+#### Reason for increasing GHG_Emissions Score
 
+- Carbon Neutrality and Scope 1 & 2 Emissions: Amgen invested in energy efficiency projects and low-carbon technologies, such as replacing large boilers with smaller, more energy-efficient ones at its Thousand Oaks facility, which reduced annual carbon emissions by approximately 465 metric tons. They expanded their electric vehicle fleet with a target of 1,800 EVs by 2027 and aimed for all Amgen facilities to achieve 100% renewable electricity by 2027.
 
-Reason for increasing GHG_Emissions Score
-
-●	Carbon Neutrality and Scope 1 & 2 Emissions: Amgen invested in energy efficiency projects and low-carbon technologies, such as replacing large boilers with smaller, more energy-efficient ones at its Thousand Oaks facility, which reduced annual carbon emissions by approximately 465 metric tons. They expanded their electric vehicle fleet with a target of 1,800 EVs by 2027 and aimed for all Amgen facilities to achieve 100% renewable electricity by 2027.
-
-●	Supplier Engagement and Scope 3 Emissions: To address Scope 3 emissions, Amgen joined the Science Based Targets initiative (SBTi) and engaged suppliers in carbon reduction initiatives. They established a target to engage 73% of suppliers by spending in supporting science-based targets by 2027. This collaborative effort included training and resources to encourage emissions reductions across Amgen's supply chain, contributing to a comprehensive approach to emissions reduction.
+- Supplier Engagement and Scope 3 Emissions: To address Scope 3 emissions, Amgen joined the Science Based Targets initiative (SBTi) and engaged suppliers in carbon reduction initiatives. They established a target to engage 73% of suppliers by spending in supporting science-based targets by 2027. This collaborative effort included training and resources to encourage emissions reductions across Amgen's supply chain, contributing to a comprehensive approach to emissions reduction.
 
  
-Reason for increasing Product_Quality_And_Safety Score
+#### Reason for increasing Product_Quality_And_Safety Score
 
-●	Enhanced Quality Management System (QMS): Amgen implemented a robust QMS that aligns with international standards (e.g., cGMP, ISO 13485, ICH), ensuring high product quality through extensive checks and regulatory compliance.
+- Enhanced Quality Management System (QMS): Amgen implemented a robust QMS that aligns with international standards (e.g., cGMP, ISO 13485, ICH), ensuring high product quality through extensive checks and regulatory compliance.
 
-●	Digital Strategy and Innovation: A new Digital Strategy and Innovation function within the Global Quality organization leverages data science and predictive analytics to proactively identify risks and prevent product defects.
+- Digital Strategy and Innovation: A new Digital Strategy and Innovation function within the Global Quality organization leverages data science and predictive analytics to proactively identify risks and prevent product defects.
 
-●	Integrated Product Surveillance (IPS) Program: The IPS program, launched in 2022, improved patient safety by enhancing process automation, record accuracy, and cross-functional oversight, enabling faster and more efficient issue resolution.
+- Integrated Product Surveillance (IPS) Program: The IPS program, launched in 2022, improved patient safety by enhancing process automation, record accuracy, and cross-functional oversight, enabling faster and more efficient issue resolution.
 
-●	Supplier Oversight and Training: Amgen introduced a global vendor training portal in 2022 and updated oversight processes to ensure supplier compliance with quality standards.
+- Supplier Oversight and Training: Amgen introduced a global vendor training portal in 2022 and updated oversight processes to ensure supplier compliance with quality standards.
 
-●	Commitment to Continuous Improvement: Regular audits, corrective actions, and employee training on quality standards have further strengthened Amgen's focus on maintaining high levels of compliance and product safety.
+- Commitment to Continuous Improvement: Regular audits, corrective actions, and employee training on quality standards have further strengthened Amgen's focus on maintaining high levels of compliance and product safety.
 
  
-Reason for decreasing Systemic_Risk_Management Score:
+#### Reason for decreasing Systemic_Risk_Management Score
 
-●	Limited Updates in Governance Practices: While the board structure and principles emphasize strong corporate governance, there may have been limited visible advancements or updates in the risk management framework over recent years, potentially impacting perception or scoring.
+- Limited Updates in Governance Practices: While the board structure and principles emphasize strong corporate governance, there may have been limited visible advancements or updates in the risk management framework over recent years, potentially impacting perception or scoring.
 
-●	Focus on Diversity over Risk Management: The governance narrative heavily focuses on board diversity and composition, with less emphasis on proactive, evolving risk management strategies. While diversity is essential, it may have diverted attention from continuous improvement in risk oversight.
+- Focus on Diversity over Risk Management: The governance narrative heavily focuses on board diversity and composition, with less emphasis on proactive, evolving risk management strategies. While diversity is essential, it may have diverted attention from continuous improvement in risk oversight.
 
-●	Lack of New Risk Mitigation Strategies: The materials highlight existing risk management practices but may lack new or enhanced strategies addressing emerging risks, such as cybersecurity or environmental risks. In the current dynamic risk landscape, stakeholders often expect frequent updates and proactive approaches to risk management.
+- Lack of New Risk Mitigation Strategies: The materials highlight existing risk management practices but may lack new or enhanced strategies addressing emerging risks, such as cybersecurity or environmental risks. In the current dynamic risk landscape, stakeholders often expect frequent updates and proactive approaches to risk management.
 
-●	Perceived Gaps in Enterprise-Wide Risk Coverage: Although Amgen mentions an enterprise-wide approach to risk management, there might be perceived gaps in how comprehensively risks are addressed or communicated to stakeholders, leading to a lower score if these practices do not meet rising industry standards.
-
-
-
-
+- Perceived Gaps in Enterprise-Wide Risk Coverage: Although Amgen mentions an enterprise-wide approach to risk management, there might be perceived gaps in how comprehensively risks are addressed or communicated to stakeholders, leading to a lower score if these practices do not meet rising industry standards.
 
 
 
