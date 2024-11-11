@@ -59,5 +59,5 @@ To ensure consistency between extracted ESG metrics and predefined standardized 
 ### Output
 The output of this step is a list of standardized ESG metrics where each extracted metric is mapped to a corresponding standard metric, along with similarity scores. This ensures that the extracted ESG metrics conform to a unified format for ease of analysis and comparison.
 
-##Summary
+## Summary
 Through these steps, the workflow achieves a complete process from PDF report extraction to standardized ESG metric output. The final structured data enables automated ESG report analysis and comparison, simplifying ESG data collection and standardization for organizations.
