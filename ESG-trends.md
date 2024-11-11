@@ -23,7 +23,7 @@ Leveraged Pandas, Statsmodels, Matplotlib, and NumPy to analyze data and derive 
 
 ### 1.	ESG Trends in the Healthcare Sector
 
-- **Sector ESG Score Analysis**
+#### Sector ESG Score Analysis
  
 
 The Environmental (E) and Governance (G) scores for the healthcare sector show a generally stable or upward trend from 2020 to 2022, indicating ongoing improvement in these areas. In contrast, the Social (S) score remains low and fluctuates slightly, suggesting ongoing challenges in social responsibility initiatives.
