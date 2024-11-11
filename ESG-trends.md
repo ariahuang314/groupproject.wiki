@@ -20,7 +20,9 @@ Leveraged Pandas, Statsmodels, Matplotlib, and NumPy to analyze data and derive 
 
 
 Analysis and Findings
+
 1.	ESG Trends in the Healthcare Sector
+
 a.	Sector ESG Score Analysis
  
 
