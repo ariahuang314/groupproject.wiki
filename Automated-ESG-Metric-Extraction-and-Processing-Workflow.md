@@ -62,5 +62,19 @@ To ensure consistency between extracted ESG metrics and predefined standardized 
 ### Output
 The output of this step is a list of standardized ESG metrics where each extracted metric is mapped to a corresponding standard metric, along with similarity scores. This ensures that the extracted ESG metrics conform to a unified format for ease of analysis and comparison.
 
+## Adding Confidence Scores to Extracted Metrics
+
+To assess the accuracy and reliability of the extracted ESG metrics, we generate a confidence score for each extraction result, represented as a decimal between 0 and 1. This confidence score is derived from the model’s internal feedback mechanism, reflecting the model’s self-assessed certainty in its output. A high confidence value indicates that the model is more certain about the extraction result, while a low confidence value suggests that the result may be less accurate. This scoring approach provides a useful reference for further data analysis.
+
+### Steps
+1. **Prompt Engineering for Confidence Estimation**: By adjusting the prompts to explicitly ask our LLM model to output a confidence level as a numeric percentage, we encourage it to generate confidence estimates for each extracted metric. For example, we might use a prompt like: “Extract the metric, value, unit, and confidence (a numeric percentage reflecting the model’s certainty in the accuracy of the extraction) from the text below.”
+2. **Providing Examples**: Including specific examples within the prompt, such as “Total GHG Emissions: 10,000 tons CO₂” with a confidence score of “95%,” helps clarify the expected format, which enables the model to generate more consistent confidence scores.
+3. **Model Output with Confidence Scores**: As the model processes these prompts, it provides a confidence estimate with each extracted metric. These confidence scores act as a self-assessment, indicating the model’s estimated accuracy for each output.
+
+### Output
+The addition of a confidence score provides a valuable indicator of reliability for the extracted data, enabling more informed decision-making. This confidence score serves as an internal gauge, reflecting the NLP model’s estimated accuracy for each metric, thus supporting higher data integrity in subsequent analyses.
+
+
+
 ## 5. Summary
 Through these steps, the workflow achieves a complete process from PDF report extraction to standardized ESG metric output. The final structured data enables automated ESG report analysis and comparison, simplifying ESG data collection and standardization for organizations.
