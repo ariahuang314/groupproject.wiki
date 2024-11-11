@@ -74,7 +74,7 @@ To assess the accuracy and reliability of the extracted ESG metrics, we generate
 ### Output
 By formatting all confidence scores to a uniform decimal representation, this approach enhances data reliability and consistency, facilitating accurate comparisons and further analysis. These standardized confidence scores act as a quantitative indicator of metric reliability, supporting higher-quality data processing and validation.
 
-## 6. Qualitative Sentiment Analysis (ESG_Qualitative.ipynb)
+## 6. Qualitative Sentiment Analysis (`ESG_Qualitative.ipynb`)
 We conduct sentiment analysis on qualitative ESG data to identify sentiment orientation within text, indicating whether each segment expresses a positive, negative, or neutral tone. Analyzing the sentiment within qualitative ESG data provides insights into stakeholder perspectives and potential concerns that might not be evident from quantitative metrics alone.
 
 ### Steps
@@ -87,7 +87,7 @@ Result Storage: Sentiment classification results are saved, including details su
 ### Output
 The output is a structured dataset that associates each ESG text segment with its sentiment classification. This qualitative dataset will later be merged with structured ESG metrics for a more comprehensive view of ESG factors.
 
-## 7. Merging Sentiment Analysis with Structured Data (ESG_metric_similarity_merge.ipynb)
+## 7. Merging Sentiment Analysis with Structured Data (`ESG_metric_similarity_merge.ipynb`)
 Once we obtain sentiment data, we focus on merging the sentiment classifications with quantitative or structured ESG metrics. Using BERT embeddings, we integrate qualitative sentiment data with structured ESG metrics based on semantic similarity, creating a cohesive dataset that aligns both qualitative and quantitative insights.
 
 ### Steps
