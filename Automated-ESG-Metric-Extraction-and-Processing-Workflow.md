@@ -24,36 +24,34 @@ The result is a clean, segmented text file with extraneous information removed. 
 
 The extracted text needs to be structured and grouped according to specific fields to create a structured entry for each ESG metric. Each entry includes the "metric" (indicator), "value," and "unit." Therefore, this step transforms text data into a JSON format that is more suitable for analysis.
 
-### Steps
+## Steps
 1. **Define Grouping Tags**: Set up `metric`, `value`, and `unit` tags for each data entry, allowing the original data to be grouped based on these tags.
 2. **Grouping by Tags**: Traverse the text data and group the content based on the tags, organizing the associated indicators and values into their respective fields.
 3. **Generate JSON Data**: Structure the grouped data into JSON format to serve as input for subsequent processing.
 
-### Output
+## Output
 The output JSON file contains individual records for each ESG metric, including details such as the metric name, value, and unit. This JSON data will be used in the following similarity matching step.
 
----
 
-## 3. Metric Extraction (`ESG_metric_LLM2.ipynb`)
+# 3. Metric Extraction (`ESG_metric_LLM2.ipynb`)
 
 Using a fine-tuned Named Entity Recognition (NER) model, specific ESG-related terms like "metric name," "value," and "unit" are automatically identified within the text to generate structured ESG data. This model is pre-trained to recognize specific ESG tags.
 
-### Steps
+## Steps
 1. **Load Fine-tuned Model**: Load the `Deberta` model fine-tuned on ESG data for named entity recognition.
 2. **Text Chunking**: Split long text into smaller chunks for processing, preventing overly long inputs.
 3. **Metric Extraction**: Process each text chunk using the NER model to extract the metric name, value, and unit. The tags output by the model are aggregated to ensure continuity.
 4. **Structured Data Creation**: Aggregate model outputs into structured data and classify according to metrics, values, and units.
 
-### Output
+## Output
 The result of this step is a structured list of ESG metrics, with each entry containing information like "metric name," "value," and "unit." This data will serve as input for similarity matching.
 
----
 
-## 4. Similarity Matching (`simiarity.ipynb`)
+# 4. Similarity Matching (`simiarity.ipynb`)
 
 To ensure consistency between extracted ESG metrics and predefined standardized ESG metrics, similarity calculation methods are used to compare the extracted metrics with a list of standardized metrics. Each extracted metric is matched to the closest standardized metric based on similarity scores for uniform analysis and reporting.
 
-### Steps
+## Steps
 1. **Load Predefined Standard Metrics**: Load a dictionary of standardized ESG metrics.
 2. **Vector Representation**:
    - Use TF-IDF vectorization to convert each extracted and standard metric into vectors.
@@ -61,9 +59,8 @@ To ensure consistency between extracted ESG metrics and predefined standardized 
 3. **Similarity Calculation**: Compute cosine similarity between each extracted metric and the standard metrics, and select matches with similarity above a defined threshold.
 4. **Generate Matching Results**: Pair each extracted metric with the most similar standard metric, forming the final structured data.
 
-### Output
+## Output
 The output of this step is a list of standardized ESG metrics where each extracted metric is mapped to a corresponding standard metric, along with similarity scores. This ensures that the extracted ESG metrics conform to a unified format for ease of analysis and comparison.
 
----
 
 Through these steps, the workflow achieves a complete process from PDF report extraction to standardized ESG metric output. The final structured data enables automated ESG report analysis and comparison, simplifying ESG data collection and standardization for organizations.
