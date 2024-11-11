@@ -62,7 +62,7 @@ To ensure consistency between extracted ESG metrics and predefined standardized 
 ### Output
 The output of this step is a list of standardized ESG metrics where each extracted metric is mapped to a corresponding standard metric, along with similarity scores. This ensures that the extracted ESG metrics conform to a unified format for ease of analysis and comparison.
 
-## Adding Confidence Scores to Extracted Metrics
+## 5. Adding Confidence Scores to Extracted Metrics
 
 To assess the accuracy and reliability of the extracted ESG metrics, we generate a confidence score for each extraction result, represented as a decimal between 0 and 1. This confidence score is derived from the model’s internal feedback mechanism, reflecting the model’s self-assessed certainty in its output. A high confidence value indicates that the model is more certain about the extraction result, while a low confidence value suggests that the result may be less accurate. This scoring approach provides a useful reference for further data analysis.
 
