@@ -10,9 +10,9 @@ This workflow is designed to automatically extract Environmental, Social, and Go
 PDF files contain the complete content of ESG reports, but text extracted directly from PDFs often includes extraneous symbols, line breaks, and other irrelevant information, which makes it unsuitable for further natural language processing (NLP) tasks. Therefore, the first step is to read and clean the content of the PDF to obtain clear, well-separated text.
 
 ### Steps
-1. **PDF Reading**: Use the `pdfplumber` library to read the content of each page in the PDF.
-2. **Text Cleaning**: Remove unnecessary whitespace, line breaks, page numbers, and retain only clean text data.
-3. **Sentence Splitting**: Use regular expressions to split the text into sentences, allowing the NLP model to process each section more accurately.
+1. **PDF Reading**: Use the `pdfplumber` library to read text content from each page of the PDF, ensuring that the entire content is extracted.
+2. **Text Cleaning**: Remove unnecessary whitespace, line breaks, page numbers, and other irrelevant characters, keeping only the relevant text data. Regular expressions and common cleaning rules are applied to remove unwanted information.
+3. **Sentence Splitting**: Use regular expressions to split the cleaned text into sentences, ensuring logical separation between sentences. This makes it easier for the Named Entity Recognition (NER) model in the next step to understand the context in each sentence and improve recognition accuracy.
 
 ### Output
 The result is a clean, segmented text file with extraneous information removed. This text will be passed on to the next step to extract specific ESG metrics.
