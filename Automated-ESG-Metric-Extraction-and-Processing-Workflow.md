@@ -22,10 +22,13 @@ The result is a clean, segmented text file with extraneous information removed. 
 The extracted text needs to be structured and grouped according to specific fields to create a structured entry for each ESG metric. Each entry includes the "metric" (indicator), "value," and "unit." Therefore, this step transforms text data into a JSON format that is more suitable for analysis.
 
 ### Steps
-1. **Define Grouping Tags**: Set up `metric`, `value`, and `unit` tags for each data entry, allowing the original data to be grouped based on these tags.
-2. **Grouping by Tags**: Traverse the text data and group the content based on the tags, organizing the associated indicators and values into their respective fields.
-3. **Generate JSON Data**: Structure the grouped data into JSON format to serve as input for subsequent processing.
-
+1. **Define Grouping Tags**: Define `metric`, `value`, and `unit` as core tags for each data entry, so the extracted data can be grouped based on these tags. Specifically:
+   - `metric`: Represents the name or category of the ESG metric.
+   - `value`: The actual value associated with the metric.
+   - `unit`: The unit associated with that value (e.g., “tons,” “million USD”).
+2. **Grouping by Tags**: Traverse the text data and group relevant metric names, values, and units under a single entry. For example, an entry might be “Carbon Emissions (metric) = 150 (value) tons (unit),” ensuring information completeness.
+3. **Generate JSON Data**: Structure the grouped data into JSON format, allowing it to be used as input for subsequent similarity matching and comparison analysis.
+ 
 ### Output
 The output JSON file contains individual records for each ESG metric, including details such as the metric name, value, and unit. This JSON data will be used in the following similarity matching step.
 
@@ -34,11 +37,11 @@ The output JSON file contains individual records for each ESG metric, including 
 
 Using a fine-tuned Named Entity Recognition (NER) model, specific ESG-related terms like "metric name," "value," and "unit" are automatically identified within the text to generate structured ESG data. This model is pre-trained to recognize specific ESG tags.
 
-### Steps
-1. **Load Fine-tuned Model**: Load the `Deberta` model fine-tuned on ESG data for named entity recognition.
-2. **Text Chunking**: Split long text into smaller chunks for processing, preventing overly long inputs.
-3. **Metric Extraction**: Process each text chunk using the NER model to extract the metric name, value, and unit. The tags output by the model are aggregated to ensure continuity.
-4. **Structured Data Creation**: Aggregate model outputs into structured data and classify according to metrics, values, and units.
+• ### Steps
+1. **Load Fine-tuned Model**: Load the fine-tuned `Deberta` model, leveraging its NER capabilities to identify ESG metrics. The model uses a `pipeline` method that can be directly applied to extract text.
+2. **Text Chunking**: To avoid errors from excessively long text inputs, split the cleaned text into smaller chunks, with each chunk within the model’s maximum input length.
+3. **Metric Extraction**: Use the NER model to process each text chunk, extracting the metric name, value, and unit from each section. The model labels each word, aggregating tags to ensure complete, continuous data extraction.
+4. **Structured Data Creation**: Aggregate the model’s output into structured data entries, classifying them as “metric name,” “value,” and “unit” to form a structured list of entries.
 
 ### Output
 The result of this step is a structured list of ESG metrics, with each entry containing information like "metric name," "value," and "unit." This data will serve as input for similarity matching.
@@ -48,13 +51,13 @@ The result of this step is a structured list of ESG metrics, with each entry con
 
 To ensure consistency between extracted ESG metrics and predefined standardized ESG metrics, similarity calculation methods are used to compare the extracted metrics with a list of standardized metrics. Each extracted metric is matched to the closest standardized metric based on similarity scores for uniform analysis and reporting.
 
-### Steps
-1. **Load Predefined Standard Metrics**: Load a dictionary of standardized ESG metrics.
+• ### Steps
+1. **Load Predefined Standard Metrics**: Load a dictionary of standardized ESG metrics, ensuring these metrics are recognized standards within the organization or industry.
 2. **Vector Representation**:
-   - Use TF-IDF vectorization to convert each extracted and standard metric into vectors.
-   - Use the BERT embedding model to encode each metric to obtain high-accuracy semantic similarity vectors.
-3. **Similarity Calculation**: Compute cosine similarity between each extracted metric and the standard metrics, and select matches with similarity above a defined threshold.
-4. **Generate Matching Results**: Pair each extracted metric with the most similar standard metric, forming the final structured data.
+   - Use TF-IDF vectorization to convert each extracted and standard metric into vectors, allowing for similarity computation.
+   - Use the BERT embedding model to encode each metric to obtain high-accuracy semantic similarity vectors. This method leverages deep learning’s semantic representations to identify metrics with similar meanings but different wording.
+3. **Similarity Calculation**: Compute the cosine similarity between each extracted metric and the standard metrics, filtering out pairs with similarity above a specified threshold to ensure matching accuracy.
+4. **Generate Matching Results**: Assign the highest similarity standard metric to each extracted metric, creating the final structured data. This output data includes each metric paired with a corresponding standardized tag and similarity score.
 
 ### Output
 The output of this step is a list of standardized ESG metrics where each extracted metric is mapped to a corresponding standard metric, along with similarity scores. This ensures that the extracted ESG metrics conform to a unified format for ease of analysis and comparison.
