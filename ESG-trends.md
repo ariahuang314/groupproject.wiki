@@ -104,14 +104,13 @@ Weaknesses:
 a.	ESG VS Company Earning
  
 Johnson & Johnson:
+
 There is a strong positive correlation (0.97) between ESG scores and annual earnings. As the ESG score declines, annual earnings also decrease, indicating a close alignment between ESG performance and financial stability.
 
 Boston Scientific Corporation:
-
 A negative correlation (-0.71) is observed between ESG scores and annual earnings. As the ESG score rises in 2021, earnings decline, and when the ESG score drops in 2022, earnings increase. This suggests an inverse relationship, where ESG improvements may not directly translate into financial gains for Boston Scientific.
 
 UnitedHealth Group Inc.:
-
 A moderate positive correlation (0.71) exists between ESG scores and annual earnings. Although the ESG score peaks in 2021 and declines in 2022, earnings continue to rise steadily, suggesting that while ESG performance is beneficial, other factors may also drive financial growth.
 
 
