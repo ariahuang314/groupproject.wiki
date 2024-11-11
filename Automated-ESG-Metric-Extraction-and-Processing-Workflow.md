@@ -68,7 +68,7 @@ To assess the accuracy and reliability of the extracted ESG metrics, we generate
 
 ### Steps
 1. **Prompt Engineering for Confidence Estimation**: By adjusting the prompts to explicitly ask our LLM model to output a confidence level as a numeric percentage, we encourage it to generate confidence estimates for each extracted metric. For example, we might use a prompt like: “Extract the metric, value, unit, and confidence (a numeric percentage reflecting the model’s certainty in the accuracy of the extraction) from the text below.”
-2. **Providing Examples**: Including specific examples within the prompt, such as “Total GHG Emissions: 10,000 tons CO₂” with a confidence score of “95%,” helps clarify the expected format, which enables the model to generate more consistent confidence scores.
+2. **Providing Examples**: Including specific examples within the prompt, such as “Total GHG Emissions: 10,000 tons CO₂” with a confidence score of “0.95,” helps clarify the expected format, which enables the model to generate more consistent confidence scores.
 3. **Model Output with Confidence Scores**: As the model processes these prompts, it provides a confidence estimate with each extracted metric. These confidence scores act as a self-assessment, indicating the model’s estimated accuracy for each output.
 
 ### Output
