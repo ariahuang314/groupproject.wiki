@@ -10,7 +10,6 @@ This workflow is designed to automatically extract Environmental, Social, and Go
 ***
 ## 1. PDF to Text (`pdf_to_txt.ipynb`)
 
-### Concepts:
 PDF files contain the complete content of ESG reports, but text extracted directly from PDFs often includes extraneous symbols, line breaks, and other irrelevant information, which makes it unsuitable for further natural language processing (NLP) tasks. Therefore, the first step is to read and clean the content of the PDF to obtain clear, well-separated text.
 
 ### Steps
@@ -25,7 +24,6 @@ The result is a clean, segmented text file with extraneous information removed. 
 
 ## 2. JSON Transformation and Grouping (`transform_json.ipynb`)
 
-### Concept
 The extracted text needs to be structured and grouped according to specific fields to create a structured entry for each ESG metric. Each entry includes the "metric" (indicator), "value," and "unit." Therefore, this step transforms text data into a JSON format that is more suitable for analysis.
 
 ### Steps
@@ -40,7 +38,6 @@ The output JSON file contains individual records for each ESG metric, including 
 
 ## 3. Metric Extraction (`ESG_metric_LLM2.ipynb`)
 
-### Concept
 Using a fine-tuned Named Entity Recognition (NER) model, specific ESG-related terms like "metric name," "value," and "unit" are automatically identified within the text to generate structured ESG data. This model is pre-trained to recognize specific ESG tags.
 
 ### Steps
@@ -56,7 +53,6 @@ The result of this step is a structured list of ESG metrics, with each entry con
 
 ## 4. Similarity Matching (`simiarity.ipynb`)
 
-### Concept
 To ensure consistency between extracted ESG metrics and predefined standardized ESG metrics, similarity calculation methods are used to compare the extracted metrics with a list of standardized metrics. Each extracted metric is matched to the closest standardized metric based on similarity scores for uniform analysis and reporting.
 
 ### Steps
