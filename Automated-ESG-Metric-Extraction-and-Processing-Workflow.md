@@ -10,15 +10,15 @@ This workflow is designed to automatically extract Environmental, Social, and Go
 ***
 ## 1. PDF to Text (`pdf_to_txt.ipynb`)
 
-• ### Concept
+### Concept
 PDF files contain the complete content of ESG reports, but text extracted directly from PDFs often includes extraneous symbols, line breaks, and other irrelevant information, which makes it unsuitable for further natural language processing (NLP) tasks. Therefore, the first step is to read and clean the content of the PDF to obtain clear, well-separated text.
 
-• ### Steps
+### Steps
 1. **PDF Reading**: Use the `pdfplumber` library to read the content of each page in the PDF.
 2. **Text Cleaning**: Remove unnecessary whitespace, line breaks, page numbers, and retain only clean text data.
 3. **Sentence Splitting**: Use regular expressions to split the text into sentences, allowing the NLP model to process each section more accurately.
 
-• ### Output
+### Output
 The result is a clean, segmented text file with extraneous information removed. This text will be passed on to the next step to extract specific ESG metrics.
 
 ---
