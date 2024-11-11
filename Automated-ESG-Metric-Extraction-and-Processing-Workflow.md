@@ -74,7 +74,35 @@ To assess the accuracy and reliability of the extracted ESG metrics, we generate
 ### Output
 The addition of a confidence score provides a valuable indicator of reliability for the extracted data, enabling more informed decision-making. This confidence score serves as an internal gauge, reflecting the NLP model’s estimated accuracy for each metric, thus supporting higher data integrity in subsequent analyses.
 
+## Qualitative Sentiment Analysis (ESG_Qualitative.ipynb)
+We conduct sentiment analysis on qualitative ESG data to identify sentiment orientation within text, indicating whether each segment expresses a positive, negative, or neutral tone. Analyzing the sentiment within qualitative ESG data provides insights into stakeholder perspectives and potential concerns that might not be evident from quantitative metrics alone.
+
+### Steps
+
+1. Text Preprocessing: ESG-related texts are first cleaned and preprocessed to remove unnecessary symbols, stopwords, and other elements that may interfere with the sentiment analysis.
+2. Sentiment Model Selection: A pretrained sentiment analysis model is loaded, which, while trained on general sentiment data, is adaptable to ESG contexts. The model uses NLP techniques to classify each text segment based on sentiment.
+3. Sentiment Classification: Each text segment is processed through the model to determine its sentiment category (positive, negative, or neutral).
+Result Storage: Sentiment classification results are saved, including details such as sentiment type and classification confidence score.
+
+### Output
+The output is a structured dataset that associates each ESG text segment with its sentiment classification. This qualitative dataset will later be merged with structured ESG metrics for a more comprehensive view of ESG factors.
+
+## Merging Sentiment Analysis with Structured Data (ESG_metric_similarity_merge.ipynb)
+Once we obtain sentiment data, we focus on merging the sentiment classifications with quantitative or structured ESG metrics. Using BERT embeddings, we integrate qualitative sentiment data with structured ESG metrics based on semantic similarity, creating a cohesive dataset that aligns both qualitative and quantitative insights.
+
+### Steps
+
+1. Embedding Sentiment Data: Generate BERT embeddings for each sentiment-labeled text segment to create numerical representations that can be used for similarity calculations.
+2. Embedding Structured ESG Metrics: Similarly, structured ESG metrics are transformed into embeddings using BERT, ensuring a consistent format for comparison with sentiment data.
+3. Similarity Calculation: Using cosine similarity, each sentiment embedding is compared to the structured ESG metric embeddings. High similarity scores indicate strong alignment between the sentiment data and the structured metric, supporting the merging process.
+4. Merging Data: Based on similarity scores, sentiment data and corresponding ESG metrics are combined into unified records, aligning both sentiment context and quantitative metrics within a single entry.
+5. Saving Merged Dataset: The final merged dataset includes both qualitative sentiment classifications and structured ESG metrics, ready for comprehensive analysis.
+
+### Output 
+The merged output is a unified ESG dataset in which each entry reflects both sentiment (qualitative) and structured metrics (quantitative), linked through BERT-based semantic similarity. This integrated dataset enables richer, multifaceted ESG analysis, providing insights into both measured performance and sentiment context within ESG data.
 
 
-## 5. Summary
+
+
+## 8. Summary
 Through these steps, the workflow achieves a complete process from PDF report extraction to standardized ESG metric output. The final structured data enables automated ESG report analysis and comparison, simplifying ESG data collection and standardization for organizations.
