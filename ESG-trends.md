@@ -46,6 +46,7 @@ Health Care Plans make notable environmental progress with slight social and gov
 The healthcare sector is making notable progress in environmental practices, with gradual improvements in waste management and emissions across sub-sectors. Governance practices remain strong, though there are slight signs of decline in some areas. However, social responsibility remains an area of concern, with declining scores indicating challenges in maintaining social standards. This summary highlights that while the sector is strengthening its environmental and governance practices, more consistent efforts are needed to improve social responsibility across healthcare sub-sectors.
 
 2.	Strengths and Weaknesses in ESG Practices
+
 a.	Score Ranking
  
 The healthcare sector excels in environmental management, including water and hazardous materials practices, and demonstrates a strong commitment to employee engagement and diversity. However, weaknesses in customer welfare, privacy, and business model resilience highlight areas where the sector could improve to enhance overall ESG performance.
@@ -99,18 +100,18 @@ Weaknesses:
 
 
 3.	Correlation Between ESG Scores and Financial Performance
+
 a.	ESG VS Company Earning
  
-
- 
-
- 
-
 Johnson & Johnson:
 There is a strong positive correlation (0.97) between ESG scores and annual earnings. As the ESG score declines, annual earnings also decrease, indicating a close alignment between ESG performance and financial stability.
+
 Boston Scientific Corporation:
+
 A negative correlation (-0.71) is observed between ESG scores and annual earnings. As the ESG score rises in 2021, earnings decline, and when the ESG score drops in 2022, earnings increase. This suggests an inverse relationship, where ESG improvements may not directly translate into financial gains for Boston Scientific.
+
 UnitedHealth Group Inc.:
+
 A moderate positive correlation (0.71) exists between ESG scores and annual earnings. Although the ESG score peaks in 2021 and declines in 2022, earnings continue to rise steadily, suggesting that while ESG performance is beneficial, other factors may also drive financial growth.
 
 
@@ -118,29 +119,23 @@ b.	ESG VS Company Market Cap
 
  
 
- 
-
- 
-
 Johnson & Johnson: There is a strong positive correlation (0.96) between ESG scores and market cap. Despite declining ESG scores, the market cap has increased, suggesting that other financial or market factors may be driving its market value.
+
 Boston Scientific Corporation: There is an inverse relationship, where a negative correlation is observed between ESG scores and market cap. As ESG scores rise, the market cap initially lags but then increases significantly, suggesting that higher ESG scores may not immediately impact market valuation.
+
 UnitedHealth Group Inc.: The company shows a moderate positive correlation (0.57) between ESG scores and market cap. Market cap growth continues even as ESG scores fluctuate, implying that while ESG performance may support market value, it is likely not the primary driver.
 
 c.	ESG VS Company Expenses
 
- 
-
- 
-
- 
-
-
 Johnson & Johnson: There is a strong positive correlation (0.96) between ESG scores and annual expenses. As the ESG score declines, annual expenses also decrease, suggesting that reductions in ESG performance may coincide with cost-saving measures.
+
 Boston Scientific Corporation: A negative correlation (-0.31) is observed between ESG scores and annual expenses. As the ESG score rises in 2021 and falls in 2022, expenses increase steadily, indicating that increased ESG performance may not directly lead to lower costs.
+
 UnitedHealth Group Inc.: There is a moderate positive correlation (0.57) between ESG scores and annual expenses. While ESG scores fluctuate, expenses rise, implying that expenses may be increasing due to operational needs rather than directly reflecting ESG performance.
 
 
 d.	Summary
+
 This part of analysis reveals varying degrees of correlation between ESG scores and financial performance across Johnson & Johnson, Boston Scientific Corporation, and UnitedHealth Group Inc.:
 
 ●	Johnson & Johnson demonstrates a strong positive correlation between ESG scores and both market cap and annual earnings, while also showing alignment with lower expenses as ESG scores decrease. This suggests that robust ESG practices may support financial stability and investor confidence. The alignment between ESG scores and reduced expenses could indicate that cost-saving measures are part of Johnson & Johnson’s ESG strategy, potentially through sustainable operations or efficiency improvements.
