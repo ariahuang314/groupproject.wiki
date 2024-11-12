@@ -1,7 +1,7 @@
 # 5.1 Model Description
 
 ## Model Objectives
-To assess and quantify a company's performance in terms of ___environmental___, ___social responsibility___, and ___governance___ (ESG) factors. These scores assist investors, companies, and stakeholders in understanding a company’s sustainability and social responsibility risks. This, in turn, supports sustainable business practices, helping governments, businesses, and investors identify and manage non-financial risks, thereby promoting sustainable development.
+Assess and quantify a company's performance in terms of ___environmental___, ___social responsibility___, and ___governance___ (ESG) factors. These scores assist investors, companies, and stakeholders in understanding a company’s sustainability and social responsibility risks. This, in turn, supports sustainable business practices, helping governments, businesses, and investors identify and manage non-financial risks, thereby promoting sustainable development.
 
 ## Model Type
 ___A rule-based scoring model___ is used: specific scoring rules, weights, and thresholds are set to extract structured data and convert it into a composite score and rating to evaluate the ESG performance of a particular company.
@@ -94,7 +94,7 @@ Table 5: Distribution of ESG reports in the healthcare industry
 The output should be in CSV format, importable into database systems to facilitate batch data processing and ensure seamless integration of the scoring model with other systems.
 
 # 5.5 Visualization of Scoring Results
-We created a visualization dashboard accessible to various roles, displaying the ESG report scores and summarizing key insights for users.
+We creat a visualization dashboard accessible to various roles, displaying the ESG report scores and summarizing key insights for users.
 
 [More details about the Design of the Visualization Dashboard](https://github.com/ariahuang314/groupproject/wiki/6-Frontend-Design)
 
