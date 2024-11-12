@@ -2,21 +2,17 @@ This workflow is designed to automatically extract Environmental, Social, and Go
 
 | Python file names   | Basic Description   | 
 | ------- | ------- | 
-| pdf_to_txt.py   | Extract text from PDF reports and clean.  |
+| pdf_to_txt.py   | Extract texts from PDF reports and clean.  |
 | divide_quantity_qualitative.py  |  Separate qualitative and quantitative metrics. | 
 | llm_model.py  |  Construct a LLM model to extract targeted ESG information from unstructured reports.  |
 | supplement_model.py   |  Qualitative metric extraction function and sentiment analysis.  |
 | merge_similarity.py   |  Use BERT embeddings to match metrics, filter the data on similarity thresholds. | 
 | save_to_database.py   |  Save the processed output files into database.   | 
 
-## 1. PDF to Text (`pdf_to_txt.py`)(TBD)
+## 1. `pdf_to_txt.py`
+We convert the ESG reports to texts and provide a pipeline to convert PDF files into clean, structured text files, particularly useful for processing documents for further text analysis. 
 
-PDF files contain the complete content of ESG reports, but text extracted directly from PDFs often includes extraneous symbols, line breaks, and other irrelevant information, which makes it unsuitable for further natural language processing (NLP) tasks. Therefore, the first step is to read and clean the content of the PDF to obtain clear, well-separated text.
-
-### Steps
-1. **PDF Reading**: Use the `pdfplumber` library to read text content from each page of the PDF, ensuring that the entire content is extracted.
-2. **Text Cleaning**: Remove unnecessary whitespace, line breaks, page numbers, and other irrelevant characters, keeping only the relevant text data. Regular expressions and common cleaning rules are applied to remove unwanted information.
-3. **Sentence Splitting**: Use regular expressions to split the cleaned text into sentences, ensuring logical separation between sentences. This makes it easier for the Named Entity Recognition (NER) model in the next step to understand the context in each sentence and improve recognition accuracy.
+`pdf_to_clean_text`: Combines `pdf_to_text`, `clean_text`, and `split_into_sentences to create a full pipeline: Extracts text from the PDF. Cleans and splits the text into sentences. Saves the cleaned, sentence-split text to a specified .txt output file.
 
 ### Output
 The result is a clean, segmented text file with extraneous information removed. This text will be passed on to the next step to extract specific ESG metrics.
@@ -35,17 +31,17 @@ Here’s an overview of each function.
 
 Class `OpenLLMAPI`: A custom class that interfaces with the OpenAI API for language model completion. It formats prompts and handles model response retrieval.
 
-`create_open_llm` Function: Initialises an `OpenLLMAPI` instance with the specified model name.
+`create_open_llm` : Initialises an `OpenLLMAPI` instance with the specified model name.
 
-`extract_json` Function: Parses JSON structures from model responses. This function uses regular expressions to find JSON-like text and then attempts to parse it into Python dictionaries.
+`extract_json`: Parses JSON structures from model responses. This function uses regular expressions to find JSON-like text and then attempts to parse it into Python dictionaries.
 
-`format_confidence` Function: Ensures confidence scores are formatted as decimals from 0 to 1 with the actual precision level produced by the model, indicating how certain the model is about the accuracy of this extraction from the semi-structured data.
+`format_confidence`: Ensures confidence scores are formatted as decimals from 0 to 1 with the actual precision level produced by the model, indicating how certain the model is about the accuracy of this extraction from the semi-structured data.
 
-`process_esg_data` Function: Sets up the prompt for ESG data extraction, reading text lines from a file. For each line, it sends a prompt to the OpenAI model and extracts JSON-based ESG metrics (indicator, value, unit, and confidence score). 
+`process_esg_data`: Sets up the prompt for ESG data extraction, reading text lines from a file. For each line, it sends a prompt to the OpenAI model and extracts JSON-based ESG metrics (indicator, value, unit, and confidence score). 
 
-`load_llm_model` Function: Calls `process_esg_data` to extract and save ESG metrics from the specified text file.
+`load_llm_model`: Calls `process_esg_data` to extract and save ESG metrics from the specified text file.
 
-**Output**
+### Output
 
 The results include metrics, values, units, and their respective confidence scores, compiled into a CSV file to ensure the extracted data is readily accessible for further analysis.
 
@@ -56,7 +52,7 @@ Here’s an overview:
 
 In the load_supplement_model function, we initialize a sentiment analysis pipeline using the distilbert-base-uncased-finetuned-sst-2-english model to evaluate sentiment. For each metric in qualitative_metrics_keywords, the function searches for sentences that contain keywords associated with that metric. When a match is found, the sentence is split into sub-sentences (each up to 512 characters), and each sub-sentence is analyzed for its sentiment label and confidence score. Finally, we extract the metric and confidence score from the results, and set the value to 1 to indicate the presence of the metric.
 
-**Output**
+### Output
 
 A `Qualitative_metrics` CSV file contains fields for the metric, the value, and the confidence score.
 
