@@ -94,7 +94,9 @@ Table 5: Distribution of ESG reports in the healthcare industry
 The output should be in CSV format, importable into database systems to facilitate batch data processing and ensure seamless integration of the scoring model with other systems.
 
 # 5.5 Visualization of Scoring Results
- - TBC
+We created a visualization dashboard accessible to various roles, displaying the ESG report scores and summarizing key insights for users.
+[More details about the Design of the Visualization Dashboard](https://github.com/ariahuang314/groupproject.wiki.git)
+
 
 # 5.6 Model Improvement and Optimization
 The advantages of a rule-based scoring model lie in its transparency, simplicity, and ease of interpretation, allowing users to clearly understand the basis and process of scoring. However, this model has limitations due to the subjectivity of its rules and limited adaptability to complex situations. For example, simple threshold settings may overlook dynamic factors and differences across industries. Therefore, the rules need to be regularly updated to ensure the model's accuracy and relevance.
