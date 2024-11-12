@@ -1,0 +1,5 @@
+ - **6.1 User Interface Overview**: Describe the overall design philosophy, including main layout and design principles.
+   - **6.2 Core Page Design**: Detail each core page design, such as the data input page and scoring result display page.
+   - **6.3 User Interaction Flow**: Explain how users interact with the frontend, listing typical user flows.
+   - **6.4 Visualization Tools**: List visualization tools and chart types used to present scoring results, facilitating data comprehension.
+   - **6.5 Responsive Design and Compatibility**: Describe how the frontend design adapts to various devices (PC, mobile) and handles browser compatibility.
