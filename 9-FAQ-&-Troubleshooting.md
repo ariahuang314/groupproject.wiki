@@ -1,4 +1,0 @@
-- **9.1 Common Questions**: List common questions users may have and their answers.
-   - **9.2 Troubleshooting Guide**: Provide steps to help users and developers diagnose issues quickly.
-   - **9.3 Error Code Explanation**: List common error codes and their meanings to aid in problem resolution.
-   - **9.4 Support Channels**: Describe contact methods for support (e.g., GitHub Issues or support email).
