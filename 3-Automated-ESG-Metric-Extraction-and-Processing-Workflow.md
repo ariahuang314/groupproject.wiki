@@ -5,6 +5,16 @@ This workflow is designed to automatically extract Environmental, Social, and Go
 3. **Similarity Matching**: Calculate the similarity between extracted metrics and a predefined list of ESG metrics for normalisation.
 4. **Transfer Learning**: 
 
+| Python file names   | Basic Description   | 
+| ------- | ------- | 
+| pdf_to_txt.py   | Extract text from PDF reports and clean.  |
+| llm_model.py   |  Construct an LLM model to extract targeted ESG information from unstructured reports. | 
+| divide_quantity_qualitative.py   | Separating qualitative and quantitative metrics from the dictionary created.   |
+| supplement_model.py   |  Perform sentimental analysis on each relevant sentences.    |
+| merge_similarity.py   |    | 
+| save_to_database.py   | Save the output files into database.   | 
+
+
 ## 1. PDF to Text (`pdf_to_txt.py`)
 
 PDF files contain the complete content of ESG reports, but text extracted directly from PDFs often includes extraneous symbols, line breaks, and other irrelevant information, which makes it unsuitable for further natural language processing (NLP) tasks. Therefore, the first step is to read and clean the content of the PDF to obtain clear, well-separated text.
