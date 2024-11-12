@@ -17,7 +17,8 @@ PDF files contain the complete content of ESG reports, but text extracted direct
 ### Output
 The result is a clean, segmented text file with extraneous information removed. This text will be passed on to the next step to extract specific ESG metrics.
 
-## 2. Automated ESG Metrics Classification: Quantitative vs. Qualitative (`filter_quantitative_qualitative_metrics.py`)
+## 2. Automated ESG Metrics Classification: Quantitative vs. Qualitative 
+### (`filter_quantitative_qualitative_metrics.py`)
 
 The extracted text needs to be structured and grouped according to specific fields to create a structured entry for each ESG metric. Each entry includes the "metric" (indicator), "value," and "unit." Therefore, this step transforms text data into a JSON format that is more suitable for analysis.
 
