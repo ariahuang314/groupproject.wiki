@@ -1,0 +1,2 @@
+- **1.1 Background**: Describe the background of the project.
+- **1.2 Target**: Outline the project's main objectives.
