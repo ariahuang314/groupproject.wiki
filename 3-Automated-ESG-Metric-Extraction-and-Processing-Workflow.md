@@ -1,10 +1,5 @@
 This workflow is designed to automatically extract Environmental, Social, and Governance (ESG) metrics from PDF reports, structure and clean the data, and perform similarity matching on the extracted metrics to standardise the data. The process includes the following steps:
 
-1. **PDF to Text**: Extract and clean text from PDF reports.
-2. **ESG Data Extraction from Text files**: 
-3. **Similarity Matching**: Calculate the similarity between extracted metrics and a predefined list of ESG metrics for normalisation.
-4. **Transfer Learning**: 
-
 | Python file names   | Basic Description   | 
 | ------- | ------- | 
 | pdf_to_txt.py   | Extract text from PDF reports and clean.  |
@@ -42,9 +37,12 @@ Class `OpenLLMAPI`: A custom class that interfaces with the OpenAI API for langu
 
 `format_confidence` Function: Ensures confidence scores are formatted as decimals from 0 to 1 with the actual precision level produced by the model, indicating how certain the model is about the accuracy of this extraction from the semi-structured data.
 
-`process_esg_data` Function: Sets up the prompt for ESG data extraction, reading text lines from a file. For each line, it sends a prompt to the OpenAI model and extracts JSON-based ESG metrics (indicator, value, unit, and confidence score). Results are saved as a CSV file, making the extracted data easily accessible for further analysis.
+`process_esg_data` Function: Sets up the prompt for ESG data extraction, reading text lines from a file. For each line, it sends a prompt to the OpenAI model and extracts JSON-based ESG metrics (indicator, value, unit, and confidence score). 
 
 `load_llm_model` Function: Calls `process_esg_data` to extract and save ESG metrics from the specified text file.
+
+**Output**
+The results include metrics, values, units, and their respective confidence scores, compiled into a CSV file to ensure the extracted data is readily accessible for further analysis.
 
 ## 3. Metric Extraction (`ESG_metric_LLM2.ipynb`)
 
