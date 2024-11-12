@@ -2,7 +2,8 @@ This workflow is designed to automatically extract Environmental, Social, and Go
 
 1. **PDF to Text**: Extract and clean text from PDF reports.
 2. **ESG Data Extraction from Text files**: 
-4. **Similarity Matching**: Calculate similarity between extracted metrics and a predefined list of ESG metrics for normalization.
+3. **Similarity Matching**: Calculate the similarity between extracted metrics and a predefined list of ESG metrics for normalisation.
+4. **Transfer Learning**: 
 
 ## 1. PDF to Text (`pdf_to_txt.ipynb`)
 
