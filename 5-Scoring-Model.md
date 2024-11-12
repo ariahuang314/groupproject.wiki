@@ -29,7 +29,7 @@ The company's final ESG performance is converted into a letter rating, ranging f
 # 5.3 Scoring Dimensions
 
 ## 5.3.1 Indicator Framework
-We refer to the SGX ESG indicator framework and incorporate the unique characteristics of the MSCI healthcare industry, ultimately identifying ___18 key issues___ and ___39 indicators___, resulting in the following hierarchical structure:
+We refer to the ___SGX ESG indicator framework___ and incorporate the unique characteristics of the ___MSCI___ healthcare industry, ultimately identifying ___18 key issues___ and ___39 indicators___, resulting in the following hierarchical structure:
 
 
 <div align="center">
@@ -67,15 +67,19 @@ The ESG scoring framework assigns scores based on three main indicator types: Di
 </div>
 
 ### 5.3.3 Weighting for Each Dimension
+
 ___What Topics Are Important?___
+
 Due to the nature of their primary business, the ESG focus varies across industries. For instance, in the financial industry, governance-related topics (such as corporate governance, transparency, and compliance) are more frequently emphasized. In the consumer goods industry, topics related to supply chain management and social responsibility appear more often. In the healthcare industry, topics such as medical waste management and social welfare are more prevalent. Therefore, we aim to reflect the importance of these topics in the scoring by assigning appropriate weights.
 
 ___Method for Creating the Dictionary___
+
 1) Collect a set of documents related to specific topics and use natural language processing techniques to extract the most representative terms from the text.
 2) Review industry reports, research papers, and ESG reports that cover specific topics, and extract frequently occurring keywords.
 3) Use synonym and thesaurus tools to expand the range of keywords and capture more content related to the topics.
 
 ___Calculation of Weights___
+
 We collected 83 ESG reports from publicly listed companies across various sub-sectors within Singapore’s healthcare industry. By calculating the frequency of topic mentions, we established weights for each metric.
 
 <div align="center">
