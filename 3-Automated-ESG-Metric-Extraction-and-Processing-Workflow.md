@@ -9,6 +9,8 @@ This workflow is designed to automatically extract Environmental, Social, and Go
 | merge_similarity.py   |  Use BERT embeddings to match metrics, filter the data on similarity thresholds. | 
 | save_to_database.py   |  Save the processed output files into database.   | 
 
+# 4可留，其他改和删
+
 ## 1. `pdf_to_txt.py`
 We convert the ESG reports to texts and provide a pipeline to convert PDF files into clean, structured text files, particularly useful for processing documents for further text analysis. 
 
