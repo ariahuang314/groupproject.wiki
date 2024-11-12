@@ -1,5 +1,5 @@
 # 1.1 Users
-We categorized the primary users of ESG reports and summarized the needs of different users:
+We categorize the primary users of ESG reports and summarized the needs of different users:
 
 ___General Users___:Interested in content related to their own interests or values, such as product quality and safety, carbon footprint, and environmental impact.
 
@@ -21,7 +21,7 @@ ___Investors___:Quickly access objective, comparable ESG scores to make better i
 ___Management___:Analyze the company’s ESG performance to enhance its reputation with investors.
 
 # 1.4 Functional Requirements
-Based on user goals and pain points, we outlined the essential features that the project must achieve:
+Based on user goals and pain points, we have outlines the essential features that the project must achieve:
 
 ___Data Input and Storage___:Support for inputting ESG report data in PDF format, with automated data cleaning and standardization.
 
