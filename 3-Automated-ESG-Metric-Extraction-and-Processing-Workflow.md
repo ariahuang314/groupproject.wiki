@@ -8,12 +8,11 @@ This workflow is designed to automatically extract Environmental, Social, and Go
 | Python file names   | Basic Description   | 
 | ------- | ------- | 
 | pdf_to_txt.py   | Extract text from PDF reports and clean.  |
-| llm_model.py   |  Construct an LLM model to extract targeted ESG information from unstructured reports. | 
-| divide_quantity_qualitative.py   | Separate qualitative and quantitative metrics.   |
+| divide_quantity_qualitative.py  |  Separate qualitative and quantitative metrics. | 
+| llm_model.py  |  Construct a LLM model to extract targeted ESG information from unstructured reports.  |
 | supplement_model.py   |  Perform sentimental analysis on each relevant sentences.    |
 | merge_similarity.py   |  Use BERT embeddings to match metrics, filter the data on similarity thresholds. | 
 | save_to_database.py   |  Save the processed output files into database.   | 
-
 
 ## 1. PDF to Text (`pdf_to_txt.py`)
 
@@ -27,8 +26,8 @@ PDF files contain the complete content of ESG reports, but text extracted direct
 ### Output
 The result is a clean, segmented text file with extraneous information removed. This text will be passed on to the next step to extract specific ESG metrics.
 
-## 2. Automated ESG Metrics Classification: Quantitative vs. Qualitative 
-### `filter_quantitative_qualitative_metrics.py`
+## 2. `divide_quantity_qualitative.py`
+From the dictionary created, we divide metrics into qualitative and quantitative categories and save them to `.json` files.
 
 The extracted text needs to be structured and grouped according to specific fields to create a structured entry for each ESG metric. Each entry includes the "metric" (indicator), "value," and "unit." Therefore, this step transforms text data into a JSON format that is more suitable for analysis.
 
