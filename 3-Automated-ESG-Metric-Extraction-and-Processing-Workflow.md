@@ -29,19 +29,22 @@ The result is a clean, segmented text file with extraneous information removed. 
 ## 2. `divide_quantity_qualitative.py`
 From the dictionary created, we divide metrics into qualitative and quantitative categories and save them to `.json` files.
 
-The extracted text needs to be structured and grouped according to specific fields to create a structured entry for each ESG metric. Each entry includes the "metric" (indicator), "value," and "unit." Therefore, this step transforms text data into a JSON format that is more suitable for analysis.
+## 3. `llm_model.py`
+We define a pipeline for extracting ESG-related metrics from semi-structured text using OpenAI's language model, specifically configured for environmental, social, and governance data. It provides utilities to retrieve ESG indicators, values, units, and confidence scores from raw text and then saves the results in CSV format. 
 
-### Steps
-1. **Define Grouping Tags**: Define `metric`, `value`, and `unit` as core tags for each data entry, so the extracted data can be grouped based on these tags. Specifically:
-   - `metric`: Represents the name or category of the ESG metric.
-   - `value`: The actual value associated with the metric.
-   - `unit`: The unit associated with that value (e.g., “tons,” “million USD”).
-2. **Grouping by Tags**: Traverse the text data and group relevant metric names, values, and units under a single entry. For example, an entry might be “Carbon Emissions (metric) = 150 (value) tons (unit),” ensuring information completeness.
-3. **Generate JSON Data**: Structure the grouped data into JSON format, allowing it to be used as input for subsequent similarity matching and comparison analysis.
- 
-### Output
-The output JSON file contains individual records for each ESG metric, including details such as the metric name, value, and unit. This JSON data will be used in the following similarity matching step.
+Here’s an overview of each function.
 
+Class `OpenLLMAPI`: A custom class that interfaces with the OpenAI API for language model completion. It formats prompts and handles model response retrieval.
+
+`create_open_llm` Function: Initialises an `OpenLLMAPI` instance with the specified model name.
+
+`extract_json` Function: Parses JSON structures from model responses. This function uses regular expressions to find JSON-like text and then attempts to parse it into Python dictionaries.
+
+`format_confidence` Function: Ensures confidence scores are formatted as decimals from 0 to 1 with the actual precision level produced by the model, indicating how certain the model is about the accuracy of this extraction from the semi-structured data.
+
+`process_esg_data` Function: Sets up the prompt for ESG data extraction, reading text lines from a file. For each line, it sends a prompt to the OpenAI model and extracts JSON-based ESG metrics (indicator, value, unit, and confidence score). Results are saved as a CSV file, making the extracted data easily accessible for further analysis.
+
+`load_llm_model` Function: Calls `process_esg_data` to extract and save ESG metrics from the specified text file.
 
 ## 3. Metric Extraction (`ESG_metric_LLM2.ipynb`)
 
