@@ -4,7 +4,7 @@
 To assess and quantify a company's performance in terms of __environmental__, __social responsibility__, and __governance__ (ESG) factors. These scores assist investors, companies, and stakeholders in understanding a company’s sustainability and social responsibility risks. This, in turn, supports sustainable business practices, helping governments, businesses, and investors identify and manage non-financial risks, thereby promoting sustainable development.
 
 ## Model Type
-__A rule-based scoring model__ is used: specific scoring rules, weights, and thresholds are set to extract structured data and convert it into a composite score and rating to evaluate the ESG performance of a particular company.
+___A rule-based scoring model___ is used: specific scoring rules, weights, and thresholds are set to extract structured data and convert it into a composite score and rating to evaluate the ESG performance of a particular company.
 
 # 5.2 Scoring Methodology
 We mainly base our scoring steps on the following three points:
