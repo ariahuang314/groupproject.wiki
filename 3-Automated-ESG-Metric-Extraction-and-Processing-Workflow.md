@@ -1,4 +1,4 @@
-This workflow is designed to automatically extract Environmental, Social, and Governance (ESG) metrics from PDF reports, structure and clean the data, and perform similarity matching on the extracted metrics to standardize the data. The process includes the following steps:
+This workflow is designed to automatically extract Environmental, Social, and Governance (ESG) metrics from PDF reports, structure and clean the data, and perform similarity matching on the extracted metrics to standardise the data. The process includes the following steps:
 
 1. **PDF to Text**: Extract and clean text from PDF reports.
 2. **ESG Data Extraction from Text files**: 
@@ -9,10 +9,10 @@ This workflow is designed to automatically extract Environmental, Social, and Go
 | ------- | ------- | 
 | pdf_to_txt.py   | Extract text from PDF reports and clean.  |
 | llm_model.py   |  Construct an LLM model to extract targeted ESG information from unstructured reports. | 
-| divide_quantity_qualitative.py   | Separating qualitative and quantitative metrics from the dictionary created.   |
+| divide_quantity_qualitative.py   | Separate qualitative and quantitative metrics.   |
 | supplement_model.py   |  Perform sentimental analysis on each relevant sentences.    |
-| merge_similarity.py   |    | 
-| save_to_database.py   | Save the output files into database.   | 
+| merge_similarity.py   |  Use BERT embeddings to match metrics, filter the data on similarity thresholds. | 
+| save_to_database.py   |  Save the processed output files into database.   | 
 
 
 ## 1. PDF to Text (`pdf_to_txt.py`)
