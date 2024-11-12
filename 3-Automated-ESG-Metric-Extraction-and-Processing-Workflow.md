@@ -5,11 +5,11 @@ This workflow is designed to automatically extract Environmental, Social, and Go
 | pdf_to_txt.py   | Extract text from PDF reports and clean.  |
 | divide_quantity_qualitative.py  |  Separate qualitative and quantitative metrics. | 
 | llm_model.py  |  Construct a LLM model to extract targeted ESG information from unstructured reports.  |
-| supplement_model.py   |  Perform sentimental analysis on each relevant sentences.    |
+| supplement_model.py   |  Qualitative metric extraction function and sentiment analysis.  |
 | merge_similarity.py   |  Use BERT embeddings to match metrics, filter the data on similarity thresholds. | 
 | save_to_database.py   |  Save the processed output files into database.   | 
 
-## 1. PDF to Text (`pdf_to_txt.py`)
+## 1. PDF to Text (`pdf_to_txt.py`)(TBD)
 
 PDF files contain the complete content of ESG reports, but text extracted directly from PDFs often includes extraneous symbols, line breaks, and other irrelevant information, which makes it unsuitable for further natural language processing (NLP) tasks. Therefore, the first step is to read and clean the content of the PDF to obtain clear, well-separated text.
 
@@ -23,6 +23,10 @@ The result is a clean, segmented text file with extraneous information removed. 
 
 ## 2. `divide_quantity_qualitative.py`
 From the dictionary created, we divide metrics into qualitative and quantitative categories and save them to `.json` files.
+
+**Output**
+
+A `qualitative_metrics_keywords` JSON file and a `quantitative_metrics_keywords` JSON file.
 
 ## 3. `llm_model.py`
 We define a pipeline for extracting ESG-related metrics from semi-structured text using OpenAI's language model, specifically configured for environmental, social, and governance data. It provides utilities to retrieve ESG indicators, values, units, and confidence scores from raw text and then saves the results in CSV format. 
@@ -42,25 +46,23 @@ Class `OpenLLMAPI`: A custom class that interfaces with the OpenAI API for langu
 `load_llm_model` Function: Calls `process_esg_data` to extract and save ESG metrics from the specified text file.
 
 **Output**
+
 The results include metrics, values, units, and their respective confidence scores, compiled into a CSV file to ensure the extracted data is readily accessible for further analysis.
 
-## 3. Metric Extraction (`ESG_metric_LLM2.ipynb`)
+## 4. `supplement_model.py`
+We extract qualitative ESG metrics and perform sentiment analysis to save structured results into a CSV file. 
 
-Using a fine-tuned Named Entity Recognition (NER) model, specific ESG-related terms like "metric name," "value," and "unit" are automatically identified within the text to generate structured ESG data. This model is pre-trained to recognize specific ESG tags.
+Here’s an overview:
 
-• ### Steps
-1. **Load Fine-tuned Model**: Load the fine-tuned `Deberta` model, leveraging its NER capabilities to identify ESG metrics. The model uses a `pipeline` method that can be directly applied to extract text.
-2. **Text Chunking**: To avoid errors from excessively long text inputs, split the cleaned text into smaller chunks, with each chunk within the model’s maximum input length.
-3. **Metric Extraction**: Use the NER model to process each text chunk, extracting the metric name, value, and unit from each section. The model labels each word, aggregating tags to ensure complete, continuous data extraction.
-4. **Structured Data Creation**: Aggregate the model’s output into structured data entries, classifying them as “metric name,” “value,” and “unit” to form a structured list of entries.
+In the load_supplement_model function, we initialize a sentiment analysis pipeline using the distilbert-base-uncased-finetuned-sst-2-english model to evaluate sentiment. For each metric in qualitative_metrics_keywords, the function searches for sentences that contain keywords associated with that metric. When a match is found, the sentence is split into sub-sentences (each up to 512 characters), and each sub-sentence is analyzed for its sentiment label and confidence score. Finally, we extract the metric and confidence score from the results, and set the value to 1 to indicate the presence of the metric.
 
-### Output
-The result of this step is a structured list of ESG metrics, with each entry containing information like "metric name," "value," and "unit." This data will serve as input for similarity matching.
+**Output**
 
+A `Qualitative_metrics` CSV file contains fields for the metric, the value, and the confidence score.
 
 ## 4. Similarity Matching (`simiarity.ipynb`)
 
-To ensure consistency between extracted ESG metrics and predefined standardized ESG metrics, similarity calculation methods are used to compare the extracted metrics with a list of standardized metrics. Each extracted metric is matched to the closest standardized metric based on similarity scores for uniform analysis and reporting.
+To ensure consistency between extracted ESG metrics and predefined standardised ESG metrics, similarity calculation methods are used to compare the extracted metrics with a list of standardized metrics. Each extracted metric is matched to the closest standardized metric based on similarity scores for uniform analysis and reporting.
 
 ### Steps
 1. **Load Predefined Standard Metrics**: Load a dictionary of standardized ESG metrics, ensuring these metrics are recognized standards within the organization or industry.
