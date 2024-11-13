@@ -47,8 +47,9 @@ With different functionalities for distinct roles—**person**, **firm**, and **
 Each view has been customized to enhance the user experience, ensuring that relevant information can be accessed and acted upon according to the needs of each role.
 <p align="center">
   <figure>
-    <img src="https://github.com/user-attachments/assets/deb66e23-1d87-4079-bed7-d93c1b63b821" alt="Sample Image">
+    <img src="https://github.com/user-attachments/assets/e2594cca-9778-4c9b-ae33-0944ff6aabf2" alt="Sample Image" width="300">
     <figcaption>Part of Dashboard Display</figcaption>
   </figure>
 </p>
+
 
