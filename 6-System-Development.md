@@ -34,7 +34,7 @@ With different functionalities for distinct roles—**person**, **firm**, and **
 
 ### 6.3.3 Dashboard application (`dash_app`)
 
-- ** Purpose ** : To provide interactive and dynamic data visualization using Dash and Plotly, allowing users to analyze ESG data through various charts and insights. This component acts as the main interface for data interpretation, helping users understand and evaluate ESG indicators in a visual format.
+- **Purpose** : To provide interactive and dynamic data visualization using Dash and Plotly, allowing users to analyze ESG data through various charts and insights. This component acts as the main interface for data interpretation, helping users understand and evaluate ESG indicators in a visual format.
 
 - **Components**:
     - **Charts** : Provides a wide range of visualizations such as ring charts, dashboards, bar charts, etc., to display key ESG data. This visual data represents indicators such as ESG scores, industry benchmarks, sustainability performance, and compliance rates. Interactive elements enable users to drill down to specific data points, compare metrics over time, and track ESG trends.
@@ -54,7 +54,7 @@ Each view has been customized to enhance the user experience, ensuring that rele
 
 ### 6.3.4 Other HTML Pages
 
-#### Importance.html
+- **Purpose**
 - **Purpose**: This page presents fundamental ESG (Environmental, Social, and Governance) concepts, relevant metrics, and their importance in sustainability, all tailored to each user role (e.g., person, firm, regulator).
 
 #### about.html
