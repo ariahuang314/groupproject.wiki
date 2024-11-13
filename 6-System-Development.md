@@ -13,7 +13,7 @@ With different functionalities for distinct roles—**person**, **firm**, and **
 
 # 6.3 Project Structure
 
-### 6.3.1 Main Application (main.py)
+### 6.3.1 Main Application (`main.py`)
    - **Purpose**: The core application file, using session to receive front-end input and upload information, connecting NLP model, initializing the Flask app, setting up routing, and connecting the front end with MySQL.
    - **Key Functions**:
      - **User Registration**: Enables user sign-up with role specification (person, firm, regulator).
@@ -32,7 +32,7 @@ With different functionalities for distinct roles—**person**, **firm**, and **
   - **Data Structuring**: Cleans, organizes, and formats extracted data, transforming it into structured datasets suitable for visualization. This prepares the data for interactive dashboards, allowing for efficient analysis and comparison.
   - **Data Storage**: Processes extracted data and prepares it for secure storage in the database, facilitating future access and visualization in the platform's dashboards.
 
-### 6.3.3 Dashboard application (' dash_app ')
+### 6.3.3 Dashboard application (`dash_app`)
 
 - ** Purpose ** : To provide interactive and dynamic data visualization using Dash and Plotly, allowing users to analyze ESG data through various charts and insights. This component acts as the main interface for data interpretation, helping users understand and evaluate ESG indicators in a visual format.
 
