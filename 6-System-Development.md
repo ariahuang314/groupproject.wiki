@@ -37,12 +37,18 @@ With different functionalities for distinct roles—**person**, **firm**, and **
 - ** Purpose ** : To provide interactive and dynamic data visualization using Dash and Plotly, allowing users to analyze ESG data through various charts and insights. This component acts as the main interface for data interpretation, helping users understand and evaluate ESG indicators in a visual format.
 
 - **Components**:
-    - ** Charts ** : Provides a wide range of visualizations such as ring charts, dashboards, bar charts, etc., to display key ESG data. This visual data represents indicators such as ESG scores, industry benchmarks, sustainability performance, and compliance rates. Interactive elements enable users to drill down to specific data points, compare metrics over time, and track ESG trends.
+    - **Charts** : Provides a wide range of visualizations such as ring charts, dashboards, bar charts, etc., to display key ESG data. This visual data represents indicators such as ESG scores, industry benchmarks, sustainability performance, and compliance rates. Interactive elements enable users to drill down to specific data points, compare metrics over time, and track ESG trends.
 
-    - ** Role Specific view ** : Customizing the dashboard to give specific recommendations based on the user's role, whether as a person, company, or regulator:
+    - **Role Specific view** : Customizing the dashboard to give specific recommendations based on the user's role, whether as a person, company, or regulator:
         - **Person** : Showcases personalized ESG data and general insights that can be applied to an individual's environment.
-        - ** Company ** : Shows company-specific ESG performance, benchmarked against industry standards, and progress towards achieving sustainability goals.
-        - ** Regulators ** : presents a high-level overview of aggregate data across companies and provides tools to monitor compliance and identify trends across industries.
+        - **Company** : Shows company-specific ESG performance, benchmarked against industry standards, and progress towards achieving sustainability goals.
+        - **Regulators** : presents a high-level overview of aggregate data across companies and provides tools to monitor compliance and identify trends across industries.
 
 Each view has been customized to enhance the user experience, ensuring that relevant information can be accessed and acted upon according to the needs of each role.
+<p align="center">
+  <figure>
+    <img src="https://github.com/user-attachments/assets/deb66e23-1d87-4079-bed7-d93c1b63b821" alt="Sample Image">
+    <figcaption>Part of Dashboard Display</figcaption>
+  </figure>
+</p>
 
