@@ -1,6 +1,7 @@
 # 7.1 ESG_score Dashbaord
-## 1. Preparation
-### 1.1 Data Import:  
+## 7.1.1 Purpose:
+This notebook helps visualize a company’s total __ESG score__ using a gauge chart, making it easier for users to quickly assess the company’s ESG performance. The categorization into different ESG levels further aids in evaluating how well a company is performing in terms of sustainability and governance.Preparation
+### Data Import:  
 The fetch_data() function loads ESG data and extract the latest ESG scores from the dataset. The total ESG score is obtained from the Total Score column in the dataset. This score is crucial for determining the company’s overall ESG rating.
 3.	ESG Rating:
 o	The function determine_esg_level() assigns an ESG rating based on the total score:
@@ -15,8 +16,7 @@ o	An input component (dummy-input) is used to trigger updates, though it remains
 o	The update_charts() function updates the gauge chart whenever a new metric is selected or the data changes. It recalculates and regenerates the gauge figure accordingly.
 7.	Running the Application:
 o	The Dash app runs on localhost:8055, where users can interact with the ESG gauge and visualize the company’s overall ESG score.
-Purpose:
-This notebook helps visualize a company’s total ESG score using a gauge chart, making it easier for users to quickly assess the company’s ESG performance. The categorization into different ESG levels further aids in evaluating how well a company is performing in terms of sustainability and governance.
+
 
 # 7.2 Ring Charts
 ## 7.2.1 Environment Score
