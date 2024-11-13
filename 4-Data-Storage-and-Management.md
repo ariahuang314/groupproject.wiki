@@ -12,11 +12,8 @@ Since ___MySQL___ can operate on various operating systems and integrates seamle
 
 The `esg_database` schema is designed to manage and analyze ESG (Environmental, Social, and Governance) information for various firms. Below is a breakdown of each table in the database.
 
----
 
----
-
-## 5. Table: `User`
+## 1. Table: `User`
 
 | Column         | Type                                | Description                            |
 |----------------|-------------------------------------|----------------------------------------|
@@ -26,7 +23,7 @@ The `esg_database` schema is designed to manage and analyze ESG (Environmental, 
 | `phone_number` | VARCHAR(20)                         | Contact number                         |
 | `role`         | ENUM('person','firm','regulator')   | User's role, either `person`, `firm`, or `regulator` |
 
----
+
 
 ## 2. Table: `Firm`
 
@@ -37,7 +34,7 @@ The `esg_database` schema is designed to manage and analyze ESG (Environmental, 
 | `country`  | VARCHAR(50)     | Country where the firm is located  |
 | `website`  | VARCHAR(255)    | Firm's website URL                |
 
----
+
 
 ## 3. Table: `ESG_Report`
 
@@ -51,7 +48,7 @@ The `esg_database` schema is designed to manage and analyze ESG (Environmental, 
 | `report_path`| VARCHAR(255)                        | File path of the uploaded report               |
 | `upload_date`| TIMESTAMP, Default: CURRENT_TIMESTAMP | Date and time the report was uploaded       |
 
----
+
 
 ## 4. Table: `ESG_Scores`
 
@@ -65,7 +62,7 @@ The `esg_database` schema is designed to manage and analyze ESG (Environmental, 
 | `E_Score`, `S_Score`, `G_Score` | DECIMAL(5,2)            | Individual scores for Environmental, Social, and Governance factors |
 | Various metrics              | DECIMAL, INT, VARCHAR, etc.  | Additional metrics for environmental impact, social responsibility, and governance practices (e.g., `Emission_intensities`, `Board_independence`, `Work_related_injuries`) |
 
----
+
 
 ## 5. Table: `Structured_data`
 
@@ -80,7 +77,7 @@ The `esg_database` schema is designed to manage and analyze ESG (Environmental, 
 | `similarity`   | DECIMAL(10,2)                     | Similarity measure for metric matching         |
 | `confidence`   | DECIMAL(10,2)                     | Confidence level of the metric's accuracy      |
 
----
+
 
 
 
