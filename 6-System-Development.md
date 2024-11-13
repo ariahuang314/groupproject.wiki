@@ -32,7 +32,7 @@ With different functionalities for distinct roles—**person**, **firm**, and **
   - **Data Structuring**: Cleans, organizes, and formats extracted data, transforming it into structured datasets suitable for visualization. This prepares the data for interactive dashboards, allowing for efficient analysis and comparison.
   - **Data Storage**: Processes extracted data and prepares it for secure storage in the database, facilitating future access and visualization in the platform's dashboards.
 
-### 6.3.3 Dashboard application (`dash_app`)
+### 6.3.3 Dashboard Application (`dash_app`)
 
 - **Purpose** : To provide interactive and dynamic data visualization using Dash and Plotly, allowing users to analyze ESG data through various charts and insights. This component acts as the main interface for data interpretation, helping users understand and evaluate ESG indicators in a visual format.
 
