@@ -1,6 +1,6 @@
 # 7.1 ESG_score Dashbaord
 ## 7.1.1 Purpose:
-This notebook helps visualize a company’s total __ESG score__ using a gauge chart, making it easier for users to quickly assess the company’s ESG performance. The categorization into different ESG levels further aids in evaluating how well a company is performing in terms of sustainability and governance.Preparation
+This notebook helps visualize a company’s total ___ESG score___ using a gauge chart, making it easier for users to quickly assess the company’s ESG performance. The categorization into different ESG levels further aids in evaluating how well a company is performing in terms of sustainability and governance.Preparation
 ### Data Import:  
 The fetch_data() function loads ESG data and extract the latest ESG scores from the dataset. The total ESG score is obtained from the Total Score column in the dataset. This score is crucial for determining the company’s overall ESG rating.
 3.	ESG Rating:
