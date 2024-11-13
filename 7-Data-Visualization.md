@@ -1,6 +1,6 @@
-7.1 ESG_score Dashbaord# 
-1. Preparation## 
-1.1 Data Import:###  
+# 7.1 ESG_score Dashbaord
+1. Preparation
+1.1 Data Import:  
 The fetch_data() function loads ESG data and extract the latest ESG scores from the dataset.
 Total ESG Score:
 o	The total ESG score is obtained from the Total Score column in the dataset. This score is crucial for determining the company’s overall ESG rating.
@@ -20,7 +20,7 @@ o	The Dash app runs on localhost:8055, where users can interact with the ESG gau
 Purpose:
 This notebook helps visualize a company’s total ESG score using a gauge chart, making it easier for users to quickly assess the company’s ESG performance. The categorization into different ESG levels further aids in evaluating how well a company is performing in terms of sustainability and governance.
 
-7.2 Ring Charts
+# 7.2 Ring Charts
 7.2.1 Environment Score
 Overview:
 This notebook visualizes the Environmental (E) score of a company using a doughnut chart. The E score represents the company's performance in the environmental aspect of its ESG (Environmental, Social, and Governance) metrics. This visualization helps stakeholders quickly assess the environmental sustainability of the company.
@@ -83,7 +83,7 @@ o	The app runs on localhost:8068 and allows users to view the governance score a
 Purpose:
 This notebook provides a visual representation of a company's governance score in the form of a doughnut chart. It helps users understand how the company is performing in terms of governance and highlights the remaining score relative to the maximum achievable value.
 
-7.3 Bar chart
+# 7.3 Bar chart
 Bar Chart: ESG Indicators Visualization
 Overview:
 This notebook focuses on visualizing ESG (Environmental, Social, and Governance) indicators using a bar chart. The data is loaded from an Excel file containing ESG scores for various companies, and a Dash web application is used to display the charts interactively.
@@ -108,7 +108,7 @@ o	The application runs on a local server (localhost:8069) and displays the ESG i
 Purpose:
 This notebook helps visualize how companies perform across different ESG dimensions. It allows users to compare companies' scores on environmental, social, and governance factors and gain insights into their ESG performance.
 
-7.4 Interactive Bar Chart and table
+# 7.4 Interactive Bar Chart and table
 Overview:
 This notebook allows users to interactively visualize ESG (Environmental, Social, and Governance) indicators using bar charts. It enables the selection of different ESG metrics, which are dynamically updated based on the user's input.
 Key Components:
@@ -137,7 +137,7 @@ o	The Dash app runs on localhost:8070, where users can interactively select metr
 Purpose:
 This notebook provides a highly interactive way for users to explore and compare different ESG metrics. It is designed to allow users to select the metrics that are most relevant to them and visualize the data in a grouped bar chart format. This feature is particularly useful for stakeholders interested in detailed ESG analysis.
 
-7.5 Worldmap
+# 7.5 Worldmap
 7.5.1 Static worldmap
 Overview:
 This notebook provides a static world map visualization using matplotlib and geopandas, highlighting specific countries (such as China, the USA, and Singapore) by displaying them in a different color. The map is used to visually emphasize geographical data for analysis.
@@ -176,7 +176,7 @@ Purpose:
 This notebook is designed to create an interactive world map for geographical data visualization. While it currently highlights two countries (China and the USA), the approach can be expanded to display more countries or different data points based on the user’s needs.
 
 
-7.6 Summary and customized suggestions
+# 7.6 Summary and customized suggestions
 Overview:
 This notebook generates customized recommendations based on the ESG (Environmental, Social, and Governance) performance of a company. The app analyzes the company's scores in these areas and provides tailored suggestions for investors, regulatory agencies, and company management.
 Key Components:
@@ -199,7 +199,7 @@ o	The Dash app runs on localhost:8091, where users can view the summary of ESG p
 Purpose:
 This notebook provides tailored insights and actionable suggestions based on a company’s ESG performance. The goal is to help investors make informed decisions, guide regulatory agencies in their oversight, and support companies in improving their sustainability practices.
 
-7.7 other options
+# 7.7 other options
 7.7.1 Stock price line chart
 Overview:
 This notebook provides a visualization of a company's stock price over the past year. It uses data fetched from Yahoo Finance and displays the stock price trends using a line chart in a Dash web application.
