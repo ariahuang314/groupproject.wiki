@@ -88,7 +88,7 @@ We collected 83 ESG reports from publicly listed companies across various sub-se
 <div align="center">
 Table 5: Distribution of ESG reports in the healthcare industry
 </div>
-More detail about the calculation of Weights will be find in `Scoring system/weight.ipynb`
+More detail about the calculation of Weights will be find in `Scoring system/scoring code.ipynb`.
 
 # 5.4 Scoring Output
 ## Data Output Format
