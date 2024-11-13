@@ -55,16 +55,13 @@ Each view has been customized to enhance the user experience, ensuring that rele
 ### 6.3.4 Other HTML Pages
 
 **Importance.html**
-    
-   Purpose: This page presents fundamental ESG (Environmental, Social, and Governance) concepts, relevant metrics, and their importance in sustainability, all tailored to each user role (e.g., person, firm, regulator).
+    Purpose: This page presents fundamental ESG (Environmental, Social, and Governance) concepts, relevant metrics, and their importance in sustainability, all tailored to each user role (e.g., person, firm, regulator).
 
 **about.html**
-    
-   Purpose: Provides a comprehensive introduction to the ESGjoy platform, explaining its mission, objectives, and long-term goals.
+    Purpose: Provides a comprehensive introduction to the ESGjoy platform, explaining its mission, objectives, and long-term goals.
 
 **help.html**
-    
-   Purpose: A guidance page on understanding ESG metrics, scoring, and industry trend analysis.
+    Purpose: A guidance page on understanding ESG metrics, scoring, and industry trend analysis.
 
 
 
