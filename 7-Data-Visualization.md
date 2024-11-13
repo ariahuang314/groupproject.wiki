@@ -1,9 +1,7 @@
 # 7.1 ESG_score Dashbaord
-1. Preparation
-1.1 Data Import:  
-The fetch_data() function loads ESG data and extract the latest ESG scores from the dataset.
-Total ESG Score:
-o	The total ESG score is obtained from the Total Score column in the dataset. This score is crucial for determining the company’s overall ESG rating.
+## 1. Preparation
+### 1.1 Data Import:  
+The fetch_data() function loads ESG data and extract the latest ESG scores from the dataset. The total ESG score is obtained from the Total Score column in the dataset. This score is crucial for determining the company’s overall ESG rating.
 3.	ESG Rating:
 o	The function determine_esg_level() assigns an ESG rating based on the total score:
 	AAA, AA, A, BBB, BB, B, or CCC, depending on the score's value.
@@ -21,7 +19,7 @@ Purpose:
 This notebook helps visualize a company’s total ESG score using a gauge chart, making it easier for users to quickly assess the company’s ESG performance. The categorization into different ESG levels further aids in evaluating how well a company is performing in terms of sustainability and governance.
 
 # 7.2 Ring Charts
-7.2.1 Environment Score
+## 7.2.1 Environment Score
 Overview:
 This notebook visualizes the Environmental (E) score of a company using a doughnut chart. The E score represents the company's performance in the environmental aspect of its ESG (Environmental, Social, and Governance) metrics. This visualization helps stakeholders quickly assess the environmental sustainability of the company.
 Key Components:
@@ -40,7 +38,7 @@ o	The Dash app runs on localhost:8066, where users can interactively explore the
 Purpose:
 This notebook helps visualize a company's environmental performance in a simple, effective way using a doughnut chart. It highlights the company's performance relative to the maximum achievable environmental score, offering a quick and easy assessment of the company's environmental sustainability.
 
-7.2.2 Social Score: Doughnut Chart Visualization
+## 7.2.2 Social Score: Doughnut Chart Visualization
 Overview:
 This notebook calculates and visualizes the Social (S) score of a company using a doughnut chart. The social score is derived from the dataset and is displayed interactively in a Dash web application.
 Key Components:
@@ -61,7 +59,7 @@ o	The app runs on localhost:8067 and visualizes the social score and its relativ
 Purpose:
 This notebook provides a visual representation of a company’s social performance through the social (S) score. The doughnut chart allows users to easily grasp how much of the score is achieved and how much is still available, offering a clear view of the company’s social performance.
 
-7.2.3 Governance Score: Doughnut Chart Visualization
+## 7.2.3 Governance Score: Doughnut Chart Visualization
 Overview:
 This notebook calculates and visualizes a company's governance score using a doughnut chart. The governance score is extracted from the dataset and displayed interactively in a Dash web application.
 Key Components:
@@ -138,7 +136,7 @@ Purpose:
 This notebook provides a highly interactive way for users to explore and compare different ESG metrics. It is designed to allow users to select the metrics that are most relevant to them and visualize the data in a grouped bar chart format. This feature is particularly useful for stakeholders interested in detailed ESG analysis.
 
 # 7.5 Worldmap
-7.5.1 Static worldmap
+## 7.5.1 Static worldmap
 Overview:
 This notebook provides a static world map visualization using matplotlib and geopandas, highlighting specific countries (such as China, the USA, and Singapore) by displaying them in a different color. The map is used to visually emphasize geographical data for analysis.
 Key Components:
@@ -157,7 +155,7 @@ o	The map is displayed statically using matplotlib. The notebook generates and s
 Purpose:
 This notebook is designed to provide a simple static map visualization that highlights specific countries. It is useful for presentations or analyses that need to emphasize specific geographical locations without requiring user interaction. The use of geopandas and matplotlib allows for efficient static map generation.
 
-7.5.2 Interactive worldmap
+## 7.5.2 Interactive worldmap
 Overview:
 This notebook provides an interactive world map visualization using Plotly, highlighting specific countries (China and the USA) with a different color to showcase geographical data. The map is rendered with a focus on visualizing data on a global scale.
 Key Components:
@@ -200,7 +198,7 @@ Purpose:
 This notebook provides tailored insights and actionable suggestions based on a company’s ESG performance. The goal is to help investors make informed decisions, guide regulatory agencies in their oversight, and support companies in improving their sustainability practices.
 
 # 7.7 other options
-7.7.1 Stock price line chart
+## 7.7.1 Stock price line chart
 Overview:
 This notebook provides a visualization of a company's stock price over the past year. It uses data fetched from Yahoo Finance and displays the stock price trends using a line chart in a Dash web application.
 Key Components:
@@ -219,7 +217,8 @@ o	The app is interactive: when the user enters a new ticker symbol, the stock pr
 o	The Dash app runs on localhost:8065, where users can enter ticker symbols and visualize stock price trends for different companies.
 Purpose:
 This notebook provides a simple and interactive way to visualize the stock price movements of companies over the past year. It helps users analyze trends and fluctuations in stock prices, which could be valuable for investors or analysts tracking market performance.
-7.7.2 horizontal bar chart 
+
+## 7.7.2 horizontal bar chart 
 Overview:
 This notebook creates a horizontal bar chart to visualize the total Environmental (E), Social (S), and Governance (G) scores of a company. It helps in comparing the overall performance across the three major ESG categories.
 Key Components:
@@ -236,7 +235,7 @@ o	The Dash app runs locally on localhost:8059, displaying the total ESG scores i
 Purpose:
 This notebook helps users quickly compare and assess the overall ESG performance of a company by visualizing the scores for Environmental, Social, and Governance aspects side by side.
 
-7.7.3 Polar chart
+## 7.7.3 Polar chart
 Overview:
 This notebook generates polar charts to visualize individual ESG indicators within each category (Environmental, Social, and Governance). These charts provide a more detailed, radial view of the metrics in each category.
 Key Components:
