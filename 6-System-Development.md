@@ -52,5 +52,17 @@ Each view has been customized to enhance the user experience, ensuring that rele
     <img src="https://github.com/user-attachments/assets/e2594cca-9778-4c9b-ae33-0944ff6aabf2" alt="截屏2024-11-13 15 54 05" width="600">  
 </p>
 
+### 6.3.4 Other HTML Pages
+
+-**Importance.html**-
+    - Purpose: This page presents fundamental ESG (Environmental, Social, and Governance) concepts, relevant metrics, and their importance in sustainability, all tailored to each user role (e.g., person, firm, regulator).
+
+-**about.html**-
+    - Purpose: Provides a comprehensive introduction to the ESGjoy platform, explaining its mission, objectives, and long-term goals.
+
+-**help.html**-
+    -Purpose: A guidance page on understanding ESG metrics, scoring, and industry trend analysis.
+
+
 
 
