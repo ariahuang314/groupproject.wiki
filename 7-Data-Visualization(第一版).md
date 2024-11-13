@@ -8,6 +8,7 @@ The fetch_data() function loads ESG data and extract the latest ___ESG score___ 
 Generates a gauge chart to visualize the total ESG score by defining create_gauge() function. The chart uses different color bands to represent score ranges, such as white for low scores, light green for mid-range, and green for high scores.
 ### Dash Application:
 The application consists of a gauge chart that dynamically displays the ESG score. An input component (dummy-input) is used to trigger updates, though it remains hidden during execution.
+![image](https://github.com/user-attachments/assets/0dde6960-9b5e-413e-ae3c-b5f3cb498e16)
 
 # 7.2 Ring Charts
 ## 7.2.1 Environment Score
