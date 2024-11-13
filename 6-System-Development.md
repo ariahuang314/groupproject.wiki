@@ -36,14 +36,13 @@ With different functionalities for distinct roles—**person**, **firm**, and **
 
 - ** Purpose ** : To provide interactive and dynamic data visualization using Dash and Plotly, allowing users to analyze ESG data through various charts and insights. This component acts as the main interface for data interpretation, helping users understand and evaluate ESG indicators in a visual format.
 
-- * * * * Component:
-- ** Charts ** : Provides a wide range of visualizations such as ring charts, dashboards, bar charts, etc., to display key ESG data. This visual data represents indicators such as ESG scores, industry benchmarks, sustainability performance, and compliance rates. Interactive elements enable users to drill down to specific data points, compare metrics over time, and track ESG trends.
+- **Components**:
+    - ** Charts ** : Provides a wide range of visualizations such as ring charts, dashboards, bar charts, etc., to display key ESG data. This visual data represents indicators such as ESG scores, industry benchmarks, sustainability performance, and compliance rates. Interactive elements enable users to drill down to specific data points, compare metrics over time, and track ESG trends.
 
-- ** Role Specific view ** : Customizing the dashboard to give specific recommendations based on the user's role, whether as a person, company, or regulator:
-- **Person** : Showcases personalized ESG data and general insights that can be applied to an individual's environment.
-- ** Company ** : Shows company-specific ESG performance, benchmarked against industry standards, and progress towards achieving sustainability goals.
-- ** Regulators ** : presents a high-level overview of aggregate data across companies and provides tools to monitor compliance and identify trends across industries.
+    - ** Role Specific view ** : Customizing the dashboard to give specific recommendations based on the user's role, whether as a person, company, or regulator:
+        - **Person** : Showcases personalized ESG data and general insights that can be applied to an individual's environment.
+        - ** Company ** : Shows company-specific ESG performance, benchmarked against industry standards, and progress towards achieving sustainability goals.
+        - ** Regulators ** : presents a high-level overview of aggregate data across companies and provides tools to monitor compliance and identify trends across industries.
 
 Each view has been customized to enhance the user experience, ensuring that relevant information can be accessed and acted upon according to the needs of each role.
 
-<img width="744" alt="截屏2024-11-13 15 43 09" src="https://github.com/user-attachments/assets/4970efac-906d-4078-9c57-33a5ab858396">
