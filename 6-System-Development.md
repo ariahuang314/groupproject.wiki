@@ -46,6 +46,9 @@ With different functionalities for distinct roles—**person**, **firm**, and **
 
 Each view has been customized to enhance the user experience, ensuring that relevant information can be accessed and acted upon according to the needs of each role.
 <p align="center">
+  <strong>Part of Dashboard Display</strong>
+</p>
+<p align="center">
     <img src="https://github.com/user-attachments/assets/e2594cca-9778-4c9b-ae33-0944ff6aabf2" alt="截屏2024-11-13 15 54 05" width="600">  
 </p>
 
