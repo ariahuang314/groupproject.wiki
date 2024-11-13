@@ -63,6 +63,12 @@ Each view has been customized to enhance the user experience, ensuring that rele
 - **Help.html**
     - **Purpose**: A guidance page on understanding ESG metrics, scoring, and industry trend analysis.
 
+### 6.3.5 Static and Template Files
+
+- **Templates**: HTML files defining front-end structure, including main pages.
+- **Static**: CSS, images and JavaScript files for styling and user interactivity.
+
+
 
 
 
