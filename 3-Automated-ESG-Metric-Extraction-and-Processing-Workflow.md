@@ -13,6 +13,7 @@ This workflow is designed to automatically extract Environmental, Social, and Go
 ## 1. `pdf_to_txt.py`
 We convert the ESG reports to texts and provide a pipeline to convert PDF files into clean, structured text files, particularly useful for processing documents for further text analysis. 
 
+### Overview
 `pdf_to_clean_text`: Combines `pdf_to_text`, `clean_text`, and `split_into_sentences to create a full pipeline: Extracts text from the PDF. Cleans and splits the text into sentences. Saves the cleaned, sentence-split text to a specified .txt output file.
 
 ### Output
@@ -21,14 +22,19 @@ The result is a clean, segmented text file with extraneous information removed. 
 ## 2. `divide_quantity_qualitative.py`
 From the dictionary created, we divide metrics into qualitative and quantitative categories and save them to `.json` files.
 
-**Output**
+
+### Overview
+
+
+
+### Output
 
 A `qualitative_metrics_keywords` JSON file and a `quantitative_metrics_keywords` JSON file.
 
 ## 3. `llm_model.py`
 We define a pipeline for extracting ESG-related metrics from semi-structured text using OpenAI's language model, specifically configured for environmental, social, and governance data. It provides utilities to retrieve ESG indicators, values, units, and confidence scores from raw text and then saves the results in CSV format. 
 
-Here’s an overview of each function.
+### Overview
 
 Class `OpenLLMAPI`: A custom class that interfaces with the OpenAI API for language model completion. It formats prompts and handles model response retrieval.
 
@@ -49,7 +55,7 @@ The results include metrics, values, units, and their respective confidence scor
 ## 4. `supplement_model.py`
 We extract qualitative ESG metrics and perform sentiment analysis to save structured results into a CSV file. 
 
-Here’s an overview:
+### Overview
 
 In the load_supplement_model function, we initialize a sentiment analysis pipeline using the distilbert-base-uncased-finetuned-sst-2-english model to evaluate sentiment. For each metric in qualitative_metrics_keywords, the function searches for sentences that contain keywords associated with that metric. When a match is found, the sentence is split into sub-sentences (each up to 512 characters), and each sub-sentence is analyzed for its sentiment label and confidence score. Finally, we extract the metric and confidence score from the results, and set the value to 1 to indicate the presence of the metric.
 
@@ -59,11 +65,22 @@ A `Qualitative_metrics` CSV file contains fields for the metric, the value, and 
 
 ## 5. `merge_similarity.py`
 
+
+
+### Overview
+
+
 ### Output
 
 ## 6. `save_to_db.py`
 
+
+
+### Overview
+
+
+
 ### Output
 
-## 8. Summary
+## 7. Summary
 Through these steps, the workflow achieves a complete process from PDF report extraction to standardized ESG metric output. The final structured data enables automated ESG report analysis and comparison, simplifying ESG data collection and standardization for organizations.
