@@ -65,7 +65,15 @@ We extract qualitative ESG metrics and perform sentiment analysis to save struct
 
 ### Overview
 
-In the load_supplement_model function, we initialize a sentiment analysis pipeline using the distilbert-base-uncased-finetuned-sst-2-english model to evaluate sentiment. For each metric in qualitative_metrics_keywords, the function searches for sentences that contain keywords associated with that metric. When a match is found, the sentence is split into sub-sentences (each up to 512 characters), and each sub-sentence is analyzed for its sentiment label and confidence score. Finally, we extract the metric and confidence score from the results, and set the value to 1 to indicate the presence of the metric.
+In the `load_supplement_model` function:
+
+- We initialize a sentiment analysis pipeline using the `distilbert-base-uncased-finetuned-sst-2-english` model to assess sentiment.
+
+- For each metric in `qualitative_metrics_keywords`, the function searches for sentences containing keywords associated with that metric.
+
+- When a match is found, the sentence is then split into sub-sentences (each with a maximum of 512 characters), and each sub-sentence will be analyzed and get its sentiment label and confidence score.
+
+- We finally extract the metric and confidence score from the results, setting the value to `1` to indicate the presence of the metric.
 
 ### Output
 
@@ -75,13 +83,13 @@ A `Qualitative_metrics` CSV file contains fields for the metric, the value, and 
 We merge the quantitative and qualitative metrics from separate files and process these metrics with a BERT model to identify semantic similarities to the target labels. The outcomes are saved based on the similarity thresholds.
 
 ### Overview
-Data Merging: We read the quantitative and qualitative files and merges them by rows.
+- Data Merging: We read the quantitative and qualitative files and merges them by rows.
 
-Embedding Calculation: We use `BERT` embeddings for both the metrics and the target labels to calculate pairwise cosine similarity.
+- Embedding Calculation: We use `BERT` embeddings for both the metrics and the target labels to calculate pairwise cosine similarity.
 
-Data Filtering: We filter metrics by similarity threshold and remove duplicates to obtain the unique and most-similar metrics.
+- Data Filtering: We filter metrics by similarity threshold and remove duplicates to obtain the unique and most-similar metrics.
 
-Data Cleaning and Final Processing: Ensures that qualitative metrics match the predefined keywords and has cleaned the non-numeric entries.
+- Data Cleaning and Final Processing: Ensures that qualitative metrics match the predefined keywords and has cleaned the non-numeric entries.
 
 ### Output
 
