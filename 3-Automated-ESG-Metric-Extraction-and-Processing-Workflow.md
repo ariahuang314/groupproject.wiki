@@ -7,9 +7,8 @@ This workflow is designed to automatically extract Environmental, Social, and Go
 | llm_model.py  |  Construct a LLM model to extract targeted ESG information from unstructured reports.  |
 | supplement_model.py   |  Qualitative metric extraction function and sentiment analysis.  |
 | merge_similarity.py   |  Use BERT embeddings to match metrics, filter the data on similarity thresholds. | 
-| save_to_database.py   |  Save the processed output files into database.   | 
+| save_to_db.py   |  Save the processed output files into database.   | 
 
-# 4可留，其他改和删
 
 ## 1. `pdf_to_txt.py`
 We convert the ESG reports to texts and provide a pipeline to convert PDF files into clean, structured text files, particularly useful for processing documents for further text analysis. 
@@ -72,47 +71,9 @@ To ensure consistency between extracted ESG metrics and predefined standardised 
 ### Output
 The output of this step is a list of standardized ESG metrics where each extracted metric is mapped to a corresponding standard metric, along with similarity scores. This ensures that the extracted ESG metrics conform to a unified format for ease of analysis and comparison.
 
-## 5. Adding Confidence Scores to Extracted Metrics
-
-To assess the accuracy and reliability of the extracted ESG metrics, we generate a confidence score for each extraction result, represented as a decimal between 0 and 1. This confidence score is derived from the model’s internal feedback mechanism, reflecting the model’s self-assessed certainty in its output. A high confidence value indicates that the model is more certain about the extraction result, while a low confidence value suggests that the result may be less accurate. This scoring approach provides a useful reference for further data analysis.
-
-### Steps
-1. **Handling Percentage Formats**: The `format_confidence` function checks if the confidence score is provided in a percentage format (e.g., `"98.5%"`). When a percentage is detected, the function strips the `%` symbol, converts the score to a decimal, and formats it with six decimal places. For instance, a confidence of `"98.5%"` is transformed to `0.985000`, making it compatible with other decimal-formatted scores.
-2. **Standardizing Numeric Formats**: If the confidence score is already a decimal number, `format_confidence` formats it directly to six decimal places. This helps maintain consistency, ensuring that all scores, whether initially presented as percentages or decimals, follow the same precision level.
-3. **Error Handling**: The function includes error handling to manage cases where the confidence score cannot be converted to a decimal. If an invalid format is encountered, the function returns `None`, allowing the program to handle such cases gracefully.
+## 6. `save_to_db.py`
 
 ### Output
-By formatting all confidence scores to a uniform decimal representation, this approach enhances data reliability and consistency, facilitating accurate comparisons and further analysis. These standardized confidence scores act as a quantitative indicator of metric reliability, supporting higher-quality data processing and validation.
-
-## 6. Qualitative Sentiment Analysis (`ESG_Qualitative.ipynb`)
-We conduct sentiment analysis on qualitative ESG data to identify sentiment orientation within text, indicating whether each segment expresses a positive, negative, or neutral tone. Analyzing the sentiment within qualitative ESG data provides insights into stakeholder perspectives and potential concerns that might not be evident from quantitative metrics alone.
-
-### Steps
-
-1. **Text Preprocessing**: ESG-related texts are first cleaned and preprocessed to remove unnecessary symbols, stopwords, and other elements that may interfere with the sentiment analysis.
-2. **Sentiment Model Selection**: A pretrained sentiment analysis model is loaded, which, while trained on general sentiment data, is adaptable to ESG contexts. The model uses NLP techniques to classify each text segment based on sentiment.
-3. **Sentiment Classification**: Each text segment is processed through the model to determine its sentiment category (positive, negative, or neutral).
-Result Storage: Sentiment classification results are saved, including details such as sentiment type and classification confidence score.
-
-### Output
-The output is a structured dataset that associates each ESG text segment with its sentiment classification. This qualitative dataset will later be merged with structured ESG metrics for a more comprehensive view of ESG factors.
-
-## 7. Merging Sentiment Analysis with Structured Data (`ESG_metric_similarity_merge.ipynb`)
-Once we obtain sentiment data, we focus on merging the sentiment classifications with quantitative or structured ESG metrics. Using BERT embeddings, we integrate qualitative sentiment data with structured ESG metrics based on semantic similarity, creating a cohesive dataset that aligns both qualitative and quantitative insights.
-
-### Steps
-
-1. **Embedding Sentiment Data**: Generate BERT embeddings for each sentiment-labeled text segment to create numerical representations that can be used for similarity calculations.
-2. **Embedding Structured ESG Metrics**: Similarly, structured ESG metrics are transformed into embeddings using BERT, ensuring a consistent format for comparison with sentiment data.
-3. **Similarity Calculation**: Using cosine similarity, each sentiment embedding is compared to the structured ESG metric embeddings. High similarity scores indicate strong alignment between the sentiment data and the structured metric, supporting the merging process.
-4. **Merging Data**: Based on similarity scores, sentiment data and corresponding ESG metrics are combined into unified records, aligning both sentiment context and quantitative metrics within a single entry.
-5. **Saving Merged Dataset**: The final merged dataset includes both qualitative sentiment classifications and structured ESG metrics, ready for comprehensive analysis.
-
-### Output 
-The merged output is a unified ESG dataset in which each entry reflects both sentiment (qualitative) and structured metrics (quantitative), linked through BERT-based semantic similarity. This integrated dataset enables richer, multifaceted ESG analysis, providing insights into both measured performance and sentiment context within ESG data.
-
-
-
 
 ## 8. Summary
 Through these steps, the workflow achieves a complete process from PDF report extraction to standardized ESG metric output. The final structured data enables automated ESG report analysis and comparison, simplifying ESG data collection and standardization for organizations.
