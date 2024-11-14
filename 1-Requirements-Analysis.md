@@ -12,7 +12,9 @@ Currently, obtaining ESG data presents the following challenges:
 1. ESG scoring models lack transparency, and standards are inconsistent.
 
 - ESG scoring models vary significantly in transparency. Different rating agencies like MSCI, S&P Global, and Dow Jones use distinct standards, often resulting in considerable differences in ESG scores for the same company across platforms. For instance, a company might receive a high MSCI rating but fall short in S&P Global's evaluation. This discrepancy arises because each agency has its own methodology for weighting ESG factors, choosing specific metrics and selecting data sources.
+
 - Some agencies rely more on voluntarily disclosed company information, while others consider third-party data and news reports.Investors may misinterpret a company’s actual ESG performance when relying on these ratings. For example, Company A might receive an “AA” rating from MSCI but only a “BB” from S&P Global, making it challenging for investors to gauge the company's sustainability.
+
 - The lack of standardized scoring models also complicates comparisons and oversight by regulatory bodies and stakeholders, leading to potential gaps in communication and trust.
 
 2. Scoring data is generally not updated in real-time, making it difficult to access a company’s current status instantly.
