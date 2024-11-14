@@ -58,18 +58,8 @@ In the load_supplement_model function, we initialize a sentiment analysis pipeli
 A `Qualitative_metrics` CSV file contains fields for the metric, the value, and the confidence score.
 
 ## 5. `merge_similarity.py`
-To ensure consistency between extracted ESG metrics and predefined standardised ESG metrics, similarity calculation methods are used to compare the extracted metrics with a list of standardized metrics. Each extracted metric is matched to the closest standardized metric based on similarity scores for uniform analysis and reporting.
-
-### Steps
-1. **Load Predefined Standard Metrics**: Load a dictionary of standardized ESG metrics, ensuring these metrics are recognized standards within the organization or industry.
-2. **Vector Representation**:
-   - Use TF-IDF vectorization to convert each extracted and standard metric into vectors, allowing for similarity computation.
-   - Use the BERT embedding model to encode each metric to obtain high-accuracy semantic similarity vectors. This method leverages deep learning’s semantic representations to identify metrics with similar meanings but different wording.
-3. **Similarity Calculation**: Compute the cosine similarity between each extracted metric and the standard metrics, filtering out pairs with similarity above a specified threshold to ensure matching accuracy.
-4. **Generate Matching Results**: Assign the highest similarity standard metric to each extracted metric, creating the final structured data. This output data includes each metric paired with a corresponding standardized tag and similarity score.
 
 ### Output
-The output of this step is a list of standardized ESG metrics where each extracted metric is mapped to a corresponding standard metric, along with similarity scores. This ensures that the extracted ESG metrics conform to a unified format for ease of analysis and comparison.
 
 ## 6. `save_to_db.py`
 
