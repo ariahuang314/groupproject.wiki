@@ -17,6 +17,15 @@ Currently, obtaining ESG data presents the following challenges:
 
 2. Scoring data is generally not updated in real-time, making it difficult to access a company’s current status instantly.
 
+- Most ESG scores are updated infrequently, typically on an annual basis rather than in real-time, meaning they may not reflect a company’s latest situation.
+
+- A company might receive a high rating early in the year based on its previous annual ESG report, but an unforeseen mid-year incident, such as an environmental spill or labor dispute, could impact its ESG performance, which would not be captured until the next rating cycle.
+
+- Since the ESG rating is not updated in real time, investors and stakeholders would still be basing decisions on outdated ratings throughout the year.
+This gap could not only erode trust but also lead to inaccurate investment decisions, missing opportunities to mitigate risks early.
+
+- As ESG data fails to keep pace with changes in a company’s circumstances, regulatory bodies face challenges in monitoring corporate sustainability efforts effectively.
+
 # 1.3 User Goals
 
 ___General Users___: Gain insight into aspects of the target company that align with their interests or values, to inform personal decision-making.
