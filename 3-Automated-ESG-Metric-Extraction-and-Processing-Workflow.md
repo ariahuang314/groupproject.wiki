@@ -15,9 +15,9 @@ We convert the ESG reports to texts by using regularization and provide a pipeli
 
 ### Overview
 
-`clean_text`: We apply regularization with regex to remove unnecessary elements, such as extra whitespace, non-ASCII characters, page headers, footers, and page numbers.
+- `clean_text`: We apply regularization with regex to remove unnecessary elements, such as extra whitespace, non-ASCII characters, page headers, footers, and page numbers.
 
-`pdf_to_clean_text`: Combines `pdf_to_text`, `clean_text`, and `split_into_sentences` to create a full pipeline: Extracts text from the PDF. Cleans and splits the text into sentences. Saves the cleaned, sentence-split text to a specified .txt output file.
+- `pdf_to_clean_text`: Combines `pdf_to_text`, `clean_text`, and `split_into_sentences` to create a full pipeline: Extracts text from the PDF. Cleans and splits the text into sentences. Saves the cleaned, sentence-split text to a specified .txt output file.
 
 ### Output
 The result is a clean, segmented text file with extraneous information removed. This text will be passed on to the next step to extract specific ESG metrics.
@@ -28,11 +28,11 @@ From the dictionary created, we divide metrics into qualitative and quantitative
 
 ### Overview
 
-A `defaultdict` is used to group keywords by their corresponding metric, creating a dictionary where each metric is associated with a list of keywords.
+- A `defaultdict` is used to group keywords by their corresponding metric, creating a dictionary where each metric is associated with a list of keywords.
 
-`qualitative_metrics_keywords`: Contains metrics that match the "Exposure" category.
+- `qualitative_metrics_keywords`: Contains metrics that match the "Exposure" category.
 
-`quantity_metrics_keywords`: Contains all other metrics not in the qualitative category.
+- `quantity_metrics_keywords`: Contains all other metrics not in the qualitative category.
 
 
 ### Output
@@ -44,17 +44,17 @@ We define a pipeline for extracting ESG-related metrics from semi-structured tex
 
 ### Overview
 
-Class `OpenLLMAPI`: A custom class that interfaces with the OpenAI API for language model completion. It formats prompts and handles model response retrieval.
+- Class `OpenLLMAPI`: A custom class that interfaces with the OpenAI API for language model completion. It formats prompts and handles model response retrieval.
 
-`create_open_llm` : Initialises an `OpenLLMAPI` instance with the specified model name.
+- `create_open_llm` : Initialises an `OpenLLMAPI` instance with the specified model name.
 
-`extract_json`: Parses JSON structures from model responses. This function uses regular expressions to find JSON-like text and then attempts to parse it into Python dictionaries.
+- `extract_json`: Parses JSON structures from model responses. This function uses regular expressions to find JSON-like text and then attempts to parse it into Python dictionaries.
 
-`format_confidence`: Ensures confidence scores are formatted as decimals from 0 to 1 with the actual precision level produced by the model, indicating how certain the model is about the accuracy of this extraction from the semi-structured data.
+- `format_confidence`: Ensures confidence scores are formatted as decimals from 0 to 1 with the actual precision level produced by the model, indicating how certain the model is about the accuracy of this extraction from the semi-structured data.
 
-`process_esg_data`: Sets up the prompt for ESG data extraction, reading text lines from a file. For each line, it sends a prompt to the OpenAI model and extracts JSON-based ESG metrics (indicator, value, unit, and confidence score). 
+- `process_esg_data`: Sets up the prompt for ESG data extraction, reading text lines from a file. For each line, it sends a prompt to the OpenAI model and extracts JSON-based ESG metrics (indicator, value, unit, and confidence score). 
 
-`load_llm_model`: Calls `process_esg_data` to extract and save ESG metrics from the specified text file.
+- `load_llm_model`: Calls `process_esg_data` to extract and save ESG metrics from the specified text file.
 
 ### Output
 
