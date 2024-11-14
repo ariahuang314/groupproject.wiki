@@ -72,11 +72,16 @@ In the load_supplement_model function, we initialize a sentiment analysis pipeli
 A `Qualitative_metrics` CSV file contains fields for the metric, the value, and the confidence score.
 
 ## 5. `merge_similarity.py`
-
-
+We merge the quantitative and qualitative metrics from separate files and process these metrics with a BERT model to identify semantic similarities to the target labels. The outcomes are saved based on the similarity thresholds.
 
 ### Overview
+Data Merging: We read the quantitative and qualitative files and merges them by rows.
 
+Embedding Calculation: We use `BERT` embeddings for both the metrics and the target labels to calculate pairwise cosine similarity.
+
+Data Filtering: We filter metrics by similarity threshold and remove duplicates to obtain the unique and most-similar metrics.
+
+Data Cleaning and Final Processing: Ensures that qualitative metrics match the predefined keywords and has cleaned the non-numeric entries.
 
 ### Output
 
