@@ -77,7 +77,7 @@ In the `load_supplement_model` function:
 
 ### Output
 
-A `Qualitative_metrics` CSV file contains fields for the metric, the value, and the confidence score.
+A `Qualitative_metrics` CSV file contains fields for the metric, the value and the confidence score.
 
 ## 5. `merge_similarity.py`
 We merge the quantitative and qualitative metrics from separate files and process these metrics with a BERT model to identify semantic similarities to the target labels. The outcomes are saved based on the similarity thresholds.
