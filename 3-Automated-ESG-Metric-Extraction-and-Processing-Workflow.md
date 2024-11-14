@@ -14,6 +14,9 @@ This workflow is designed to automatically extract Environmental, Social, and Go
 We convert the ESG reports to texts by using regularization and provide a pipeline to convert PDF files into clean, structured text files, particularly useful for processing documents for further text analysis. 
 
 ### Overview
+
+`clean_text`: We apply regularization with regex to remove unnecessary elements, such as extra whitespace, non-ASCII characters, page headers, footers, and page numbers.
+
 `pdf_to_clean_text`: Combines `pdf_to_text`, `clean_text`, and `split_into_sentences` to create a full pipeline: Extracts text from the PDF. Cleans and splits the text into sentences. Saves the cleaned, sentence-split text to a specified .txt output file.
 
 ### Output
