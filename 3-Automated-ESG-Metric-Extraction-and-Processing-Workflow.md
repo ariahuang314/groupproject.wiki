@@ -92,6 +92,7 @@ We merge the quantitative and qualitative metrics from separate files and proces
 - Data Cleaning and Final Processing: Ensures that qualitative metrics match the predefined keywords and has cleaned the non-numeric entries.
 
 ### Output
+The output is a merged CSV file containing both quantitative and qualitative metrics. Key columns include `metrics`, `values`, `units` and similarity scores, where `similarity` highlights the relevance between metrics and target labels. The output has unique entries retained from each standard metric , based on the highest similarity and confidence values.
 
 ## 6. `save_to_db.py`
 Save all the structured data into database which is called 'Structured_data'(see part 4 for more details). 
