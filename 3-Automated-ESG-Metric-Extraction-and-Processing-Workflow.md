@@ -81,14 +81,7 @@ A `Qualitative_metrics` CSV file contains fields for the metric, the value, and 
 ### Output
 
 ## 6. `save_to_db.py`
-
-
-
-### Overview
-
-
-
-### Output
+Save all the structured data into database which is called 'Structured_data'(see part 4 for more details). 
 
 ## 7. Summary
 Through these steps, the workflow achieves a complete process from PDF report extraction to standardized ESG metric output. The final structured data enables automated ESG report analysis and comparison, simplifying ESG data collection and standardization for organizations.
