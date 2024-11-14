@@ -58,7 +58,7 @@ In the load_supplement_model function, we initialize a sentiment analysis pipeli
 
 A `Qualitative_metrics` CSV file contains fields for the metric, the value, and the confidence score.
 
-## 4. Similarity Matching (`simiarity.ipynb`)
+## 4. 'merge_similarity.py'
 
 To ensure consistency between extracted ESG metrics and predefined standardised ESG metrics, similarity calculation methods are used to compare the extracted metrics with a list of standardized metrics. Each extracted metric is matched to the closest standardized metric based on similarity scores for uniform analysis and reporting.
 
