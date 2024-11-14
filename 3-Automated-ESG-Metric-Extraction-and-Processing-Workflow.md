@@ -61,7 +61,7 @@ We define a pipeline for extracting ESG-related metrics from semi-structured tex
 The results include metrics, values, units, and their respective confidence scores, compiled into a CSV file to ensure the extracted data is readily accessible for further analysis.
 
 ## 4. `supplement_model.py`
-We extract qualitative ESG metrics and perform sentiment analysis to save structured results into a CSV file. 
+We load a sentiment analysis model to process qualitative metrics based on a JSON file of metric keywords. The function searches for keyword matches within the text file and splits matched sentences into shorter sub-sentences for analysis. Using it, we evaluate each sub-sentence to obtian sentiment and confidence score. For each detected metric, we assign a value of 1, store it in a new DataFrame alongside its confidence score and drop duplicates. 
 
 ### Overview
 
