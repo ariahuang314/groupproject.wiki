@@ -37,7 +37,7 @@ From the dictionary created, we divide metrics into qualitative and quantitative
 
 ### Output
 
-A `qualitative_metrics_keywords` JSON file and a `quantitative_metrics_keywords` JSON file.
+A `qualitative_metrics_keywords` JSON file and a `quantitative_metrics_keywords` JSON file. The `quantitative_metrics_keywords` will be fed into a large language model to help extract structured numerical information from text, while `qualitative_metrics_keywords` will be applied to DistilBERT to obtain sentiment information.
 
 ## 3. `llm_model.py`
 We define a pipeline for extracting ESG-related metrics from semi-structured text using OpenAI's language model, specifically configured for environmental, social, and governance data. It provides utilities to retrieve ESG indicators, values, units, and confidence scores from raw text and then saves the results in CSV format. 
