@@ -95,7 +95,7 @@ We merge the quantitative and qualitative metrics from separate files and proces
 The output is a merged CSV file containing both quantitative and qualitative metrics. Key columns include `metrics`, `values`, `units` and similarity scores, where `similarity` highlights the relevance between metrics and target labels. The output has unique entries retained from each standard metric , based on the highest similarity and confidence values.
 
 ## 6. `save_to_db.py`
-Save all the structured data into database which is called 'Structured_data'[(click to get more details).](https://github.com/ariahuang314/groupproject/wiki/3-Automated-ESG-Metric-Extraction-and-Processing-Workflow)
+Save all the structured data into database which is called 'Structured_data'[(click to get more details).](https://github.com/ariahuang314/groupproject/wiki/4-Data-Storage-and-Management#5-table-structured_data)
 
 ## 7. Summary
 Through these steps, the workflow achieves a complete process from PDF report extraction to standardized ESG metric output. The final structured data enables automated ESG report analysis and comparison, simplifying ESG data collection and standardization for organizations.
