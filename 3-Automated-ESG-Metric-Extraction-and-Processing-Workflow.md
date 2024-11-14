@@ -11,10 +11,10 @@ This workflow is designed to automatically extract Environmental, Social, and Go
 
 
 ## 1. `pdf_to_txt.py`
-We convert the ESG reports to texts and provide a pipeline to convert PDF files into clean, structured text files, particularly useful for processing documents for further text analysis. 
+We convert the ESG reports to texts by using regularization and provide a pipeline to convert PDF files into clean, structured text files, particularly useful for processing documents for further text analysis. 
 
 ### Overview
-`pdf_to_clean_text`: Combines `pdf_to_text`, `clean_text`, and `split_into_sentences to create a full pipeline: Extracts text from the PDF. Cleans and splits the text into sentences. Saves the cleaned, sentence-split text to a specified .txt output file.
+`pdf_to_clean_text`: Combines `pdf_to_text`, `clean_text`, and `split_into_sentences` to create a full pipeline: Extracts text from the PDF. Cleans and splits the text into sentences. Saves the cleaned, sentence-split text to a specified .txt output file.
 
 ### Output
 The result is a clean, segmented text file with extraneous information removed. This text will be passed on to the next step to extract specific ESG metrics.
