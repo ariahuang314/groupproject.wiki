@@ -28,6 +28,11 @@ From the dictionary created, we divide metrics into qualitative and quantitative
 
 ### Overview
 
+A `defaultdict` is used to group keywords by their corresponding metric, creating a dictionary where each metric is associated with a list of keywords.
+
+`qualitative_metrics_keywords`: Contains metrics that match the "Exposure" category.
+
+`quantity_metrics_keywords`: Contains all other metrics not in the qualitative category.
 
 
 ### Output
