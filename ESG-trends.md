@@ -173,6 +173,26 @@ Potential Reasons for These Results
 
 - Perceived Gaps in Enterprise-Wide Risk Coverage: Although Amgen mentions an enterprise-wide approach to risk management, there might be perceived gaps in how comprehensively risks are addressed or communicated to stakeholders, leading to a lower score if these practices do not meet rising industry standards.
 
+####Risk assessment
+
+- The analysis indicates significant insights into the relationship between ESG scores and financial risk metrics. At a 95% confidence level, the Value at Risk (VaR) is approximately -0.62, which suggests a potential 62% loss in market capitalization under adverse conditions. This highlights the substantial volatility in the sector, where external shocks or negative market events can have a considerable impact.
+
+- While high ESG scores may not directly mitigate short-term volatility, they appear to contribute to improved long-term risk management. The ESG-related practices likely foster enhanced stakeholder trust and better risk governance, which could reduce the impact of market fluctuations over time. This is further evidenced by the adjustment of the company’s beta value, which decreased from 1.2 to 1.02 when factoring in the ESG score. The new beta suggests that companies with higher ESG scores demonstrate a slightly lower sensitivity to market changes, reflecting the potential for greater stability and resilience in the face of market volatility.
+
+- In conclusion, while ESG scores may not entirely shield companies from short-term financial turbulence, they appear to offer significant risk mitigation over the long run by improving overall risk management and investor confidence. Companies should consider these benefits when evaluating their ESG strategies and integrate these factors into broader risk management frameworks.
+
+
+
+
+####Model Performance Evaluation
+
+- The Random Forest model demonstrated strong performance in predicting Governance scores. The R² value of 0.500 indicates that the model explains 50% of the variance in Governance scores, reflecting solid predictive accuracy.
+
+- XGBoost showed robust performance, with an R² of 0.435, explaining 43.5% of the variance in Governance scores. While slightly lower than the Random Forest model, this is still a strong result, suggesting that XGBoost effectively fits the data.
+
+- The Voting Regressor model achieved the best performance in predicting the overall ESG score, with an R² of 0.521, indicating that it explains more than 52% of the variance in ESG scores. This is the highest predictive accuracy among the models tested, suggesting that the Voting Regressor is highly effective in capturing the complexity of ESG factors.
+
+- In conclusion,the Voting Regressor model demonstrated the strongest overall performance in predicting ESG scores, with an R² of 0.521, indicating high predictive accuracy.The Random Forest model showed strong results in predicting Governance scores (R² = 0.500), while XGBoost also performed well (R² = 0.435), reflecting effective model fitting for Governance predictions.
 
 
 
@@ -181,3 +201,4 @@ Potential Reasons for These Results
 This project provided a comprehensive analysis of ESG trends, strengths, and weaknesses, and the relationship between ESG scores and financial performance within the healthcare sector, focusing on Johnson & Johnson, Boston Scientific Corporation, and UnitedHealth Group Inc. Using the ESG-Bert model to evaluate ESG scores across various dimensions alongside collected financial data, the study revealed how environmental, social, and governance practices are reflected in financial outcomes. While the healthcare sector demonstrated strengths in waste management and employee safety, challenges persisted in areas like customer privacy and competitive ethics. Each company's distinctive ESG approach also highlighted how diverse strategies can influence financial metrics, such as market cap, earnings, and expenses, in different ways.
 
 This project underscores that strong ESG performance can enhance financial stability and positively affect market perception; however, the specific impacts and timing vary due to differences in company strategies, industry-specific demands, and types of ESG investment. In healthcare, regulatory and operational factors may lead to both immediate and delayed financial effects from ESG practices, particularly in areas like risk management, where Amgen Inc.'s emphasis on board diversity may have diverted resources from developing proactive risk strategies. This analysis demonstrates the value of ESG as a long-term resilience and trust-building strategy, though financial returns may be indirect or gradual. Future research could further clarify these dynamics by examining ESG's influence on additional financial metrics and comparing industry-specific ESG impacts across sectors.
+
