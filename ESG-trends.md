@@ -163,7 +163,7 @@ Potential Reasons for These Results
 - Commitment to Continuous Improvement: Regular audits, corrective actions, and employee training on quality standards have further strengthened Amgen's focus on maintaining high levels of compliance and product safety.
 
  
-#### Reason for decreasing Systemic_Risk_Management Score
+Reason for decreasing Systemic_Risk_Management Score
 
 - Limited Updates in Governance Practices: While the board structure and principles emphasize strong corporate governance, there may have been limited visible advancements or updates in the risk management framework over recent years, potentially impacting perception or scoring.
 
@@ -173,7 +173,7 @@ Potential Reasons for These Results
 
 - Perceived Gaps in Enterprise-Wide Risk Coverage: Although Amgen mentions an enterprise-wide approach to risk management, there might be perceived gaps in how comprehensively risks are addressed or communicated to stakeholders, leading to a lower score if these practices do not meet rising industry standards.
 
-####Risk assessment
+Risk assessment
 
 - The analysis indicates significant insights into the relationship between ESG scores and financial risk metrics. At a 95% confidence level, the Value at Risk (VaR) is approximately -0.62, which suggests a potential 62% loss in market capitalization under adverse conditions. This highlights the substantial volatility in the sector, where external shocks or negative market events can have a considerable impact.
 
@@ -184,7 +184,7 @@ Potential Reasons for These Results
 
 
 
-####Model Performance Evaluation
+Model Performance Evaluation
 
 - The Random Forest model demonstrated strong performance in predicting Governance scores. The R² value of 0.500 indicates that the model explains 50% of the variance in Governance scores, reflecting solid predictive accuracy.
 
