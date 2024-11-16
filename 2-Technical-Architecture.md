@@ -8,9 +8,9 @@
 **Backend Main Features:**  
 1. **Data Processing and Analysis**: Integrates multiple modules to extract, clean, and structure text from PDF documents.  
 2. **Metric Classification and Scoring**: Utilizes advanced models (e.g., BERT) to calculate scores for qualitative and quantitative metrics and generate an overall ESG score.  
-3. **LLM Model Support**: Incorporates OpenAI-based language models to extract ESG-related metrics from semi-structured text, including key indicators, values, units, and confidence scores, providing robust semantic understanding for data analysis.  
-4. **Database Management**: Manages user data, file paths, and analysis results to ensure efficient and secure data storage.  
-5. **Scalability and Optimization**: Supports multi-user concurrent access, dynamically generates personalized improvement recommendations, and ensures scalability and stability through advanced architectural design.  
+3. **LLM Model Support**: Incorporates OpenAI-based language models to extract ESG-related metrics from semi-structured text, including key indicators, values, units and confidence scores, providing robust semantic understanding for data analysis.  
+4. **Scoring Calculation**: Utilizes a specialized scoring method to combine the extracted ESG metrics with predefined scoring rules, generating scores for Environment (E), Social (S) and Governance (G). This module ensures the accuracy and consistency of the scoring logic, providing users with reliable reference results.
+5. **Result Storage**: Stores the processed ESG data and its analysis results in a structured database, enabling efficient data management and supporting fast querying and further analysis. The database link prioritizes efficiency and security, ensuring that users can access relevant data anytime.
 
 **Conclusion**: 
 The frontend focuses on user experience and data visualization, while the backend handles core data processing and functionality. Together, the architecture enables the seamless visualization and analysis of ESG reports. [See more details in the code section.](https://github.com/ariahuang314/groupproject) 
