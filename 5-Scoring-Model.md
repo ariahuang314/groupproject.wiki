@@ -96,7 +96,7 @@ The output should be in CSV format, importable into database systems to facilita
 # 5.5 Visualization of Scoring Results
 We creat a visualization dashboard accessible to various roles, displaying the ESG report scores and summarizing key insights for users.
 
-[More details about the Design of the Visualization Dashboard](https://github.com/ariahuang314/groupproject/wiki/6-Frontend-Design)
+[More details about the Design of the Visualization Dashboard](https://github.com/ariahuang314/groupproject/wiki/7-Data-Visualization)
 
 
 # 5.6 Model Improvement and Optimization
