@@ -18,13 +18,13 @@ This page will guide users on obtaining an API key from OpenAI's platform to ena
 6. **Configure the API Key on a Local Machine**: 
 If you are running the project on your local computer, you can set up the OpenAI API key for seamless access:
 
-- **Create a Configuration File**:  
-  Create a `.env` file in a secure directory on your device (e.g., `C:/config/.env`).  
+  - **Create a Configuration File**:  
+    Create a `.env` file in a secure directory on your device (e.g., `C:/config/.env`).  
 
-- **Add the API Key**:  
-  Inside the `.env` file, include the following line:  
-  ```plaintext
-  OPENAI_API_KEY=sk-...
-  ```
-- **Link the File to Your Application**:
-  Ensure the application uses a library to load environment variables from the `.env` file at runtime.
+  - **Add the API Key**:  
+    Inside the `.env` file, include the following line:  
+    ```plaintext
+    OPENAI_API_KEY=sk-...
+    ```
+  - **Link the File to Your Application**:
+    Ensure the application uses a library to load environment variables from the `.env` file at runtime.
