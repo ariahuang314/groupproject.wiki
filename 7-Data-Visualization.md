@@ -47,6 +47,7 @@ ___Insights___: The  bar chart provides users with insights into a company's per
 
 ## 7.2.4 Interactive Table and Bar Chart
 To meet the individual needs of different users, this section provides a flexible indicator selection function. After users choose specific environmental, social, or governance indicators, the system will automatically generate a detailed table and bar chart, facilitating uses to analyze the scores of individual or multiple indicators.
+
 ___Insights___: By freely selecting indicators to display, users are able to focus on the metrics of ___ESG___ that they care about. This flexibility allows the dash board to meet different decision-making needs. For instance, investors may focus on investment risks, while management may be more interested in specific metrics in the environmental or social areas.
 <div align="center">
     <img src="https://github.com/ariahuang314/groupproject/blob/GroupB-ESG-estimate/Visualization/images/Interactive_Chart.png" alt=" Interactive Bar Chart" width="500"/>
@@ -57,6 +58,7 @@ ___Insights___: By freely selecting indicators to display, users are able to foc
 
 ## 7.2.5 Summary and Recommendations of Company report 
 A summary report is generated based on the company's performance data across environmental, social and governance areas, providing users with intuitive insights and practical recommendations. The report is aimed at management, investors and regulators, helping them to optimize their sustainability strategy across all dimensions and identify key areas for improvement.
+
 ___Insights___: The summary and recommendation report not only helps users understand the reasons behind their company's ___ESG score___, but also provides them with references for further optimization in order to enhance sustainability in future development.
 <div align="center">
     <img src="https://github.com/ariahuang314/groupproject/blob/GroupB-ESG-estimate/Visualization/images/Suggesions.png" alt=" Suggestion" width="500"/>
@@ -64,3 +66,17 @@ ___Insights___: The summary and recommendation report not only helps users under
 <div align="center">
     Figure5 Summary and Suggestions
 </div>
+
+## 7.3 Overview of Code Implementation
+To achieve the desired functionality, the code is structured into the following segments:
+
+___Data Acquisition and Processing:___ This involves fetching ___ESG___ data from databases or files and then filtering and processing the data based on user-defined criteria.
+
+___Visualization Generation:___ Leveraging libraries such as Plotly, we create a variety of charts, including dashboards and bar charts. These visualizations are dynamically tailored to reflect the ___ESG___ indicators selected by the user.
+
+___Interaction Design:___ This component facilitates the interaction between the user and the ___ESG___ indicators, enabling the generation of corresponding visualizations and tables in response to user selections.
+
+___Layout and Style:___ We design the layout to enhance the aesthetic appeal of the charts and ensure they are user-friendly across different devices.
+
+# 7.4 Summary
+The ___ESG___ data dashboard serves as a tool for users to visualize a company's performance across environmental, social, and governance aspects through an array of charts and graphs. The dashboard, which includes an aggregate view, sub-dimension scores, detailed indicator analysis, a flexible selection feature, and a summary recommendation module, forms a comprehensive tool for presenting ___ESG___ performance. It not only provides insights into current ___ESG___ scores but also highlights the company's strengths and areas for improvement across various dimensions, assisting users in making informed decisions.
