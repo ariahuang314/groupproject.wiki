@@ -12,7 +12,7 @@
 4. **Database Management**: Manages user data, file paths, and analysis results to ensure efficient and secure data storage.  
 5. **Scalability and Optimization**: Supports multi-user concurrent access, dynamically generates personalized improvement recommendations, and ensures scalability and stability through advanced architectural design.  
 
-**Conclusion:**: 
+**Conclusion**: 
 The frontend focuses on user experience and data visualization, while the backend handles core data processing and functionality. Together, the architecture enables the seamless visualization and analysis of ESG reports. [See more details in the code section.](https://github.com/ariahuang314/groupproject) 
 
 后面的这一大段是AI生成的吗？前面这段我大概把前后端干了什么总结了一下，如果不OK我可以再改
