@@ -67,5 +67,21 @@ ___Insights___: The summary and recommendation report not only helps users under
     Figure5 Summary and Suggestions
 </div>
 
-# 7.3 Summary
+# 7.3 Code Implementation Overview
+To achieve the aforementioned functionality, the code is organized into several key components:
+
+___Data Acquisition___: ESG data is extracted by the NLP model, and the scores are calculated by the scoring model created by our teammates.
+[More details about the Score Model](https://github.com/ariahuang314/groupproject/wiki/5-Scoring-Model)
+
+___Visualization Generation___: We use dash and Plotly to create charts. Each chart is dynamically adjusted according to the ___ESG___ report uploaded by the user.
+
+___Interaction Design___: This feature allows users to interact by selecting ___ESG___ indicators, which in turn generates corresponding bar chart and table based on users' choices.
+
+___Layout and Styling___: The layout is designed to ensure that all charts are aesthetically pleasing and easy to read, with a consistent display effect across different devices.
+
+___Summary and Recommendation Generation___: Based on the ESG data, specific summaries and recommendations are generated to help users identify and improve key areas.
+
+This structured approach ensures that the dashboard not only presents current scores but also highlights a company's strengths and areas for enhancement, providing valuable insights for management, investors, and regulators.
+
+# 7.4 Summary
 The ___ESG___ data dashboard serves as a tool for users to visualize a company's performance across ___environmental___, ___social___, and ___governance___ aspects through an array of charts and graphs. The dashboard, which includes an aggregate view, sub-dimension scores, detailed indicator analysis, a flexible selection feature, and a summary recommendation module, forms a comprehensive tool for presenting ___ESG___ performance. It not only provides insights into current ___ESG___ scores but also highlights the company's strengths and areas for improvement across various dimensions, assisting users in making informed decisions.
