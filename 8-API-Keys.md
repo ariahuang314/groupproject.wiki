@@ -16,8 +16,7 @@ This page will guide users on obtaining an API key from OpenAI's platform to ena
    Please keep the API key confidential to prevent unauthorized access to the OpenAI services linked to the account. Avoid sharing it publicly or hardcoding it into public repositories.  
 
 6. **Configure the API Key on a Local Machine**: 
-
-If you are running the project on your local computer, you can set up the OpenAI API key for seamless access:
+   If you are running the project on your local computer, you can set up the OpenAI API key for seamless access:
 
   - **Create a Configuration File**:  
     Create a `.env` file in a secure directory on your device (e.g., `C:/config/.env`).  
