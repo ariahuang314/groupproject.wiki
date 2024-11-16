@@ -67,7 +67,7 @@ ___Insights___: The summary and recommendation report not only helps users under
     Figure5 Summary and Suggestions
 </div>
 
-## 7.3 Overview of Code Implementation
+# 7.3 Overview of Code Implementation
 To achieve the desired functionality, the code is structured into the following segments:
 
 ___Data Acquisition and Processing:___ This involves fetching ___ESG___ data from databases or files and then filtering and processing the data based on user-defined criteria.
