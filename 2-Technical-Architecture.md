@@ -15,7 +15,7 @@
 **Conclusion:**: 
 The frontend focuses on user experience and data visualization, while the backend handles core data processing and functionality. Together, the architecture enables the seamless visualization and analysis of ESG reports. [See more details in the code section.](https://github.com/ariahuang314/groupproject) 
 
-（后面的这一大段是AI生成的吗？前面这段我大概把前后端干了什么总结了一下，如果不OK我可以再改）
+后面的这一大段是AI生成的吗？前面这段我大概把前后端干了什么总结了一下，如果不OK我可以再改
 ---------------------------------------------------------------------------------------------------
 
 **3.1 System Architecture Overview**
