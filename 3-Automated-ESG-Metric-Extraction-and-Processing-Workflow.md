@@ -1,5 +1,7 @@
 This workflow is designed to automatically extract Environmental, Social, and Governance (ESG) metrics from PDF reports, structure and clean the data, and perform similarity matching on the extracted metrics to standardise the data. The process includes the following steps:
 
+![111](file:///Users/jiaozijun/Desktop/5105%E6%B5%81%E7%A8%8B%E5%9B%BE.jpg)
+
 | Python file names   | Basic Description   | 
 | ------- | ------- | 
 | pdf_to_txt.py   | Extract texts from PDF reports and clean.  |
