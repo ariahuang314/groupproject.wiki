@@ -13,10 +13,12 @@
 5. **Scalability and Optimization**: Supports multi-user concurrent access, dynamically generates personalized improvement recommendations, and ensures scalability and stability through advanced architectural design.  
 
 **Conclusion:**: 
-The frontend focuses on user experience and data visualization, while the backend handles core data processing and functionality. Together, the architecture enables the seamless visualization and analysis of ESG reports. [See more details in the code section.]() 
+The frontend focuses on user experience and data visualization, while the backend handles core data processing and functionality. Together, the architecture enables the seamless visualization and analysis of ESG reports. [See more details in the code section.](https://github.com/ariahuang314/groupproject) 
 
-（后面的是AI生成的吗？前面这段我大概把前后端干了什么总结了一下，如果不OK我可以再改）
-- **3.1 System Architecture Overview**
+（后面的这一大段是AI生成的吗？前面这段我大概把前后端干了什么总结了一下，如果不OK我可以再改）
+---------------------------------------------------------------------------------------------------
+
+**3.1 System Architecture Overview**
      - **Architecture Diagram**: Present the overall architecture diagram of the project, including interactions between frontend, backend, database, and third-party services. Simple diagram tools like Draw.io or Lucidchart can be used.
      - **Architecture Type**: Explain the system architecture type, such as microservices, monolithic, service mesh, or event-driven architecture.
      - **Data Flow**: Describe data flow within the system, e.g., how user input data is transmitted to the backend and then returned to the frontend for display.
