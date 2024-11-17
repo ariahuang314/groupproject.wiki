@@ -1,11 +1,11 @@
 
-# Frontend Main Features
+# 2.1 Frontend Main Features
 1. **User Interface Design**: Provides an intuitive and user-friendly interface, including login pages, dashboards, and analysis result displays.  
 2. **Data Visualization**: Displays visual comparisons of a company's performance in Environmental (E), Social (S), and Governance (G) dimensions against industry averages using bar charts and other visual aids.  
 3. **Interactive Analysis**: Allows users to select specific ESG metrics of interest, dynamically adjusting the dashboard to display relevant data.  
 4. **File Upload**: Enables users to upload annual sustainability reports for backend data processing.  
 
-# Backend Main Features
+# 2.2 Backend Main Features
 1. **Data Processing and Analysis**: Integrates multiple modules to extract, clean, and structure text from PDF documents.  
 2. **Metric Classification and Scoring**: Utilizes advanced models (e.g., BERT) to calculate scores for qualitative and quantitative metrics and generate an overall ESG score.  
 3. **LLM Model Support**: Incorporates OpenAI-based language models to extract ESG-related metrics from semi-structured text, including key indicators, values, units and confidence scores, providing robust semantic understanding for data analysis.  
