@@ -20,7 +20,7 @@ ___Insights___: A high ___total ESG score___ suggests that the company performs 
     <img src="https://github.com/ariahuang314/groupproject/blob/GroupB_ESG_estimate/Visualization/images/ESG_totalscore.png" alt=" ESG Dashboard" width="500"/>
 </div>
 <div align="center">
-    Figure1 ESG Dashboard
+    Fig.1 ESG Dashboard
 </div>
 
 ## 7.2.2 Histograms of E, S, G Scores
@@ -31,7 +31,7 @@ ___Insights___: These charts help management and investors quickly grasp a compa
     <img src="https://github.com/ariahuang314/groupproject/blob/GroupB_ESG_estimate/Visualization/images/Three_Scores.png" alt=" Three Scores" width="500"/>
 </div>
 <div align="center">
-    Figure2 E Score, S Score and G Score with Industry Mean Line
+    Fig.2 E Score, S Score and G Score with Industry Mean Line
 </div>
 
 ## 7.2.3 Histogram of ESG Metrics
@@ -42,7 +42,7 @@ ___Insights___: The  bar chart provides users with insights into a company's per
     <img src="https://github.com/ariahuang314/groupproject/blob/GroupB_ESG_estimate/Visualization/images/Metrcis%20Bar%20Chart.png" alt=" Histogram of ESG Metrics" width="500"/>
 </div>
 <div align="center">
-    Figure3 Histogram of ESG Metrics
+    Fig.3 Histogram of ESG Metrics
 </div>
 
 ## 7.2.4 Interactive Table and Bar Chart
@@ -53,7 +53,7 @@ ___Insights___: By freely selecting indicators to display, users are able to foc
     <img src="https://github.com/ariahuang314/groupproject/blob/GroupB_ESG_estimate/Visualization/images/Interactive_Chart.png" alt=" Interactive Bar Chart" width="500"/>
 </div>
 <div align="center">
-    Figure4 Interactive Bar Chart
+    Fig.4 Interactive Bar Chart
 </div>
 
 ## 7.2.5 Summary and Recommendations of Company report 
@@ -64,7 +64,7 @@ ___Insights___: The summary and recommendation report not only helps users under
     <img src="https://github.com/ariahuang314/groupproject/blob/GroupB_ESG_estimate/Visualization/images/Suggesions.png" alt=" Suggestion" width="500"/>
 </div>
 <div align="center">
-    Figure5 Summary and Suggestions
+    Fig.5 Summary and Suggestions
 </div>
 
 # 7.3 Code Implementation Overview
