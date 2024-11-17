@@ -5,9 +5,7 @@ Annual reports and sustainability reports published by various companies.
 # 4.2 Data Storage Method
 Since ___MySQL___ can operate on various operating systems and integrates seamlessly with multiple programming languages, this project uses ___MySQL___ as the data storage solution.
 
-# 4.3 Data Table Structure
-
-# 4.4 Database Structure for `esg_database`
+# 4.3 Database Structure for `esg_database`
 
 
 The `esg_database` schema is designed to manage and analyze ESG (Environmental, Social, and Governance) information for various firms. Below is a breakdown of each table in the database.
