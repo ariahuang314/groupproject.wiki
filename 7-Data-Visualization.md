@@ -17,7 +17,7 @@ The dashboard presents a company's total ___ESG score___, providing users with a
 
 ___Insights___: A high ___total ESG score___ suggests that the company performs well on ___ESG___ and aligns with the industry's sustainability standards, while a lower score may indicate there are areas that need improvement.
 <div align="center">
-    <img src="https://github.com/ariahuang314/groupproject/blob/GroupB-ESG-estimate/Visualization/images/ESG_totalscore.png" alt=" ESG Dashboard" width="500"/>
+    <img src="https://github.com/ariahuang314/groupproject/blob/GroupB_ESG_estimate/Visualization/images/ESG_totalscore.png" alt=" ESG Dashboard" width="500"/>
 </div>
 <div align="center">
     Figure1 ESG Dashboard
@@ -28,7 +28,7 @@ To present E, S, and G scores, we try a variety of methods, including horizontal
 
 ___Insights___: These charts help management and investors quickly grasp a company's competitiveness in each dimension, relative to other campany's in the same industry. For instance, a score below the industry average on a specific dimension could indicate that the company has areas of weakness that require attention.
 <div align="center">
-    <img src="https://github.com/ariahuang314/groupproject/blob/GroupB-ESG-estimate/Visualization/images/Three_Scores.png" alt=" Three Scores" width="500"/>
+    <img src="https://github.com/ariahuang314/groupproject/blob/GroupB_ESG_estimate/Visualization/images/Three_Scores.png" alt=" Three Scores" width="500"/>
 </div>
 <div align="center">
     Figure2 E Score, S Score and G Score with Industry Mean Line
