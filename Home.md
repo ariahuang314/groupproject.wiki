@@ -14,7 +14,7 @@ Our platform empowers users to:
 - **Receive actionable recommendations:** Leverage peer comparisons to improve ESG performance.
 
 Explore how our system can streamline sustainability efforts and drive meaningful progress toward ESG goals.  
-[Clink here and Welcome to ESGjoy!](http://43.156.233.50:5001/)
+🔗[Welcome to ESGjoy!](http://43.156.233.50:5001/)
 
 ## Team members
 
