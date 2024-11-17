@@ -7,9 +7,9 @@ This project introduces an innovative system designed to automate ESG informatio
 
 Our platform empowers users to:
 
-___Visualize ESG report details: ___ Gain clarity with intuitive visuals.
-___Reduce reading complexity: ___ Save time and focus on what matters most.
-___Receive actionable recommendations: ___ Leverage peer comparisons to improve ESG performance.
+**Visualize ESG report details:** Gain clarity with intuitive visuals.
+**Reduce reading complexity:** Save time and focus on what matters most.
+**Receive actionable recommendations:** Leverage peer comparisons to improve ESG performance.
 Explore how our system can streamline sustainability efforts and drive meaningful progress toward ESG goals.
 
 ## Team members
