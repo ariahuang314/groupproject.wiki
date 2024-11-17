@@ -1,11 +1,16 @@
 
 # **WELCOME TO ESGJOY!!!**
 
-e.g.
-- [项目介绍](https://github.com/ariahuang314/groupproject.wiki/项目介绍)
-- [评分系统](https://github.com/ariahuang314/groupproject.wiki/评分系统)
-- [趋势分析](https://github.com/ariahuang314/groupproject.wiki/趋势分析)
-- [前端设计与展示](https://github.com/ariahuang314/groupproject.wiki/前端设计与展示)
+Environmental, Social, and Governance (ESG) is more than a trend or a regulatory mandate—it's a critical framework for fostering long-term growth, enhancing risk management, and boosting investor confidence.
+
+This project introduces an innovative system designed to automate ESG information extraction from unstructured reports and evaluate ESG performance across industries. Leveraging large language models and a robust scoring framework, our solution enhances data quality, simplifies data extraction, and provides in-depth visualizations for actionable insights.
+
+Our platform empowers users to:
+
+-**Visualize ESG report details: ** Gain clarity with intuitive visuals.
+-**Reduce reading complexity: ** Save time and focus on what matters most.
+-**Receive actionable recommendations: ** Leverage peer comparisons to improve ESG performance.
+Explore how our system can streamline sustainability efforts and drive meaningful progress toward ESG goals.
 
 ## Team members
 
