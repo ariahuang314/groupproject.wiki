@@ -7,7 +7,7 @@ e.g.
 - [前端设计与展示](https://github.com/ariahuang314/groupproject.wiki/前端设计与展示)
 
 ## Team members
-### If you have any questions, please feel free to contact us!
+
 ### Subgroup A
 | NAME   | EMAIL   | 
 | ------- | ------- | 
@@ -24,3 +24,5 @@ e.g.
 | SUN XINYI  |  e1351761@u.nus.edu |
 | WANG HONGSHENG   |  e1351962@u.nus.edu  |
 | ZOU YIYAN   |  e1351453@u.nus.edu  |
+
+### If you have any questions, please feel free to contact us!
