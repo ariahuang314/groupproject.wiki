@@ -39,7 +39,7 @@ To further analyze a company's specific performance across the 21 ___ESG___ metr
 
 ___Insights___: The  bar chart provides users with insights into a company's performance on specific ___ESG metrics___. For example, looking at the scores of 21 metrics can help leaders figure out which parts of the business need more effort or investment.
 <div align="center">
-    <img src="https://github.com/ariahuang314/groupproject/blob/GroupB-ESG-estimate/Visualization/images/Metrcis%20Bar%20Chart.png" alt=" Histogram of ESG Metrics" width="500"/>
+    <img src="https://github.com/ariahuang314/groupproject/blob/GroupB_ESG_estimate/Visualization/images/Metrcis%20Bar%20Chart.png" alt=" Histogram of ESG Metrics" width="500"/>
 </div>
 <div align="center">
     Figure3 Histogram of ESG Metrics
@@ -50,7 +50,7 @@ To meet the individual needs of different users, this section provides a flexibl
 
 ___Insights___: By freely selecting indicators to display, users are able to focus on the metrics of ___ESG___ that they care about. This flexibility allows the dash board to meet different decision-making needs. For instance, investors may focus on investment risks, while management may be more interested in specific metrics in environmental or social areas.
 <div align="center">
-    <img src="https://github.com/ariahuang314/groupproject/blob/GroupB-ESG-estimate/Visualization/images/Interactive_Chart.png" alt=" Interactive Bar Chart" width="500"/>
+    <img src="https://github.com/ariahuang314/groupproject/blob/GroupB_ESG_estimate/Visualization/images/Interactive_Chart.png" alt=" Interactive Bar Chart" width="500"/>
 </div>
 <div align="center">
     Figure4 Interactive Bar Chart
@@ -61,7 +61,7 @@ A summary report is generated based on the company's performance data across env
 
 ___Insights___: The summary and recommendation report not only helps users understand the reasons behind their company's ___ESG score___, but also provides them with references for further optimization in order to enhance sustainability in future development.
 <div align="center">
-    <img src="https://github.com/ariahuang314/groupproject/blob/GroupB-ESG-estimate/Visualization/images/Suggesions.png" alt=" Suggestion" width="500"/>
+    <img src="https://github.com/ariahuang314/groupproject/blob/GroupB_ESG_estimate/Visualization/images/Suggesions.png" alt=" Suggestion" width="500"/>
 </div>
 <div align="center">
     Figure5 Summary and Suggestions
