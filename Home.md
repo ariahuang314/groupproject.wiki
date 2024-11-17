@@ -25,4 +25,4 @@ e.g.
 | WANG HONGSHENG   |  e1351962@u.nus.edu  |
 | ZOU YIYAN   |  e1351453@u.nus.edu  |
 
-### If you have any questions, please feel free to contact us!
+ If you have any questions, please feel free to contact us!
