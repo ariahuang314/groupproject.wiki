@@ -20,7 +20,7 @@ This page will guide users on obtaining an API key from OpenAI's platform to ena
    If you are running the project on your local computer, you can set up the OpenAI API key for seamless access:
 
   - **Create a Configuration File**:  
-    Create a `.env` file in a secure directory on your device (e.g., `C:/config/.env`).  
+    Create a `.env` file in the same directory as `scr`.
 
   - **Add the API Key**:  
     Inside the `.env` file, include the following line:  
@@ -28,4 +28,4 @@ This page will guide users on obtaining an API key from OpenAI's platform to ena
     OPENAI_API_KEY=sk-...
     ```
   - **Link the File to Your Application**:
-    Ensure the application uses a library to load environment variables from the `.env` file at runtime.
+    Ensure the application uses a library `python-dotenv` to load environment variables from the `.env` file at runtime.
