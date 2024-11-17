@@ -30,4 +30,4 @@ This page will guide users on obtaining an API key from OpenAI's platform to ena
   - **Link the File to Your Application**:
     Ensure the application uses a library `python-dotenv` to load environment variables from the `.env` file at runtime.
 
-7. If you cannot run the model using your own API key, feel free to contact us (e.g., WeChat) to get our API key to help you run the model.
+7. If you cannot run the model using your own API key, feel free to contact us (e.g., WeChat) to get our API key to help you run the model successfully.
