@@ -7,6 +7,7 @@ e.g.
 - [前端设计与展示](https://github.com/ariahuang314/groupproject.wiki/前端设计与展示)
 
 ## Team members
+### If you have any questions, please feel free to contact us!
 ### Subgroup A
 | NAME   | EMAIL   | 
 | ------- | ------- | 
